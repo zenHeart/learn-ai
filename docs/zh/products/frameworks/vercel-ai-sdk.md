@@ -143,4 +143,4 @@ export async function streamUI(input: string) {
 ## 下一步
 
 - 构建一个 **[聊天机器人](../../projects/beginner/ai-chatbot.md)**。
-- 学习如何使用 SDK 进行 **[工具调用](../protocols/tool-calling.md)**。
+- 学习如何使用 SDK 进行 **[工具调用](../../integration/protocols/tool-calling.md)**。

@@ -22,14 +22,14 @@ role: cheatsheet
 | [GitHub Copilot](./copilot-glossary#github-copilot) | GitHub 的 AI 编程助手，多入口、多模型 |
 | [Prompt / PE / Context](./copilot-glossary#prompt-prompt-engineering-context) | 输入 / 组织输入的方法 / 附带的额外信息 |
 | [四种交互界面](./copilot-glossary#四种交互界面) | 补全、Chat、CLI、Cloud agent |
-| [Ask / Edit / Agent](./copilot-glossary#ask--edit--agent-三种模式) | Chat 的三档自主程度 |
-| [聊天参与者](./copilot-glossary#聊天参与者chat-participant) | `@` 前缀，把提问限定到某个领域 |
-| [工具与工具集](./copilot-glossary#工具与工具集tools--tool-sets) | `#` 前缀，Chat 能调用的能力单元 |
-| [自定义指令](./copilot-glossary#自定义指令custom-instructions) | 自动注入的项目级约束 |
-| [提示文件](./copilot-glossary#提示文件prompt-files) | `.prompt.md`，手动调用的可复用任务 |
+| [Ask / Edit / Agent](./copilot-glossary#ask-edit-agent-三种模式) | Chat 的三档自主程度 |
+| [聊天参与者](./copilot-glossary#聊天参与者-chat-participant) | `@` 前缀，把提问限定到某个领域 |
+| [工具与工具集](./copilot-glossary#工具与工具集-tools-tool-sets) | `#` 前缀，Chat 能调用的能力单元 |
+| [自定义指令](./copilot-glossary#自定义指令-custom-instructions) | 自动注入的项目级约束 |
+| [提示文件](./copilot-glossary#提示文件-prompt-files) | `.prompt.md`，手动调用的可复用任务 |
 | [Agent Skills](./copilot-glossary#agent-skills) | 带资源的目录，专项任务知识包 |
 | [Plugins](./copilot-glossary#plugins) | 可安装的 agent / skill / hook 包——**不是**已日落的 Extensions |
-| [MCP](./copilot-glossary#mcpmodel-context-protocol) | 开放协议，AI 与外部工具通信的标准 |
+| [MCP](./copilot-glossary#mcp-model-context-protocol) | 开放协议，AI 与外部工具通信的标准 |
 | [Cloud agent](./copilot-glossary#cloud-agent) | GitHub 云端后台跑任务，产出 PR |
 | [Copilot app](./copilot-glossary#copilot-app) | 并行 agent 会话的桌面壳 |
 | [Copilot Spaces](./copilot-glossary#copilot-spaces) | 命名的上下文包（仓库+文件+说明） |

@@ -394,5 +394,5 @@ graph LR
 ## 11. 延伸阅读
 
 - [Agent 引擎](./agents.md)
-- [记忆系统](./architecture.md#7-memory记忆系统)
+- [记忆系统](./architecture.md#_11-memory-记忆系统)
 - [上下文压缩](../index.md#35-上下文压缩compaction)

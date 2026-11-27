@@ -32,7 +32,7 @@ Official first-level entries first. This directory **only expands TraeCode**. Ev
 | **TRAE Enterprise** | [www.trae.ai/enterprise](https://www.trae.ai/enterprise) | One row: team sales |
 | **TraeCode CLI** | Enterprise page: **coming soon** | One row: not shipped; do not invent commands |
 | **TRAE Editor for Unity** | [CN tutorial](https://docs.trae.cn/ide_trae-editor-for-unity-tutorial.md) | One row: Unity plugin |
-| **China site TraeCode / TraeWork** | [www.trae.cn](https://www.trae.cn/) · Quickstart links [www.trae.com.cn](https://www.trae.com.cn) · [docs.trae.cn](https://docs.trae.cn/ide_what-is-trae-code) | [Tutorial · pick a surface](./trae.md#1-pick-a-surface-china-vs-international) |
+| **China site TraeCode / TraeWork** | [www.trae.cn](https://www.trae.cn/) · Quickstart links [www.trae.com.cn](https://www.trae.com.cn) · [docs.trae.cn](https://docs.trae.cn/ide_what-is-trae-code) | [Tutorial · pick a surface](./trae.md#_1-pick-a-surface-china-vs-international) |
 | **Volcengine TRAE** | [volcengine.com/product/trae](https://www.volcengine.com/product/trae) | One row: CN cloud catalog slot |
 | **Doubao** | Issue #79 | One row → forthcoming [Doubao family](/products/doubao/) |
 | **Coze** | Issue #81 | One row → forthcoming [Coze family](/products/coze/) |
@@ -91,9 +91,9 @@ What do I want to do?
 
 | Stage | Read | Goal |
 |-------|------|------|
-| 1. Pick a surface | [Tutorial · China vs international](./trae.md#1-pick-a-surface-china-vs-international) | Do not mix installers or accounts |
+| 1. Pick a surface | [Tutorial · China vs international](./trae.md#_1-pick-a-surface-china-vs-international) | Do not mix installers or accounts |
 | 2. Install and open a project | [Tutorial](./trae.md) | Official download, then a local folder or clone |
-| 3. Split the two modes | [Tutorial · IDE / SOLO](./trae.md#5-switch-ide-mode-and-solo-mode) | Top-left switch; SOLO is not TraeWork |
+| 3. Split the two modes | [Tutorial · IDE / SOLO](./trae.md#_5-switch-ide-mode-and-solo-mode) | Top-left switch; SOLO is not TraeWork |
 | 4. Look up facts | [Cheatsheet](./trae-cheatsheet.md) | OS, device limit, official URLs |
 
 ## Feature lookup

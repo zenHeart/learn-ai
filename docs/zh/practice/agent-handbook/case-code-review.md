@@ -597,7 +597,7 @@ BLOCK merge only if: 安全漏洞 or 破坏性变更（且置信度高于熔断�
 ## 12. 参考
 
 - 原文：[aliyun/ai-agent-handbook 第 25 章 · Kitta：领域专用 Code Review Agent](https://raw.githubusercontent.com/aliyun/ai-agent-handbook/HEAD/06-case-study/%E7%AC%AC25%E7%AB%A0%20%E7%A0%94%E5%8F%91%E6%95%88%E8%83%BD/Kitta%EF%BC%9A%E9%A2%86%E5%9F%9F%E4%B8%93%E7%94%A8%20Code%20Review%20Agent.md)
-- 站内串联：[procurement-plan 采购与实施方案](./procurement-plan.md)（成本与责任红线）· [reporter Vibe Coding 报告](./reporter.md)（行业判断）· [ai-efficiency-practice 跨平台提效实践](https://github.com/zenHeart/learn-ai/blob/master/docs/practice/ai-efficiency-practice.md)（AI 覆盖全链路的另一视角）· [index 企业实践目录](./index.md)
+- 站内串联：[procurement-plan 采购与实施方案](../procurement-plan.md)（成本与责任红线）· [reporter Vibe Coding 报告](../reporter.md)（行业判断）· [ai-efficiency-practice 跨平台提效实践](https://github.com/zenHeart/learn-ai/blob/master/docs/practice/ai-efficiency-practice.md)（AI 覆盖全链路的另一视角）· [index 企业实践目录](./index.md)
 - 建议同节并列的姊妹页：ABACI 内核质量门禁（定向测试与缺陷模式复用）——「该不该合」与「有没有被验证过」是一对。
 - 第三方报告（可自行核对）：DORA《State of AI-assisted Software Development》· Linux Foundation《The CRA Readiness Reality: What Changed and What Didn't Between 2025 and 2026》
 - 原文声明：「本文档为技术能力介绍材料，文中数据来源于内部评测与生产环境统计。」

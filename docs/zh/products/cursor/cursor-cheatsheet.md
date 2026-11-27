@@ -138,7 +138,7 @@ role: cheatsheet
 | **Design Mode** | Agents Window 浏览器里点 / 画 / 说 | [Glossary](./cursor-glossary#design-mode) |
 | **Origin** | Cursor 的 git forge；先占用 codebase 名 | [Glossary](./cursor-glossary#origin) |
 | **Security Agents** | PR 审查 + cron 扫描；团队池 | [Glossary](./cursor-glossary#security-agents) |
-| **PR Routing** | 派审人；可能自动批 | [Glossary](./cursor-glossary#pr-routing--approval) |
+| **PR Routing** | 派审人；可能自动批 | [Glossary](./cursor-glossary#pr-routing-approval) |
 | **SDK** | 用 `@cursor/sdk` / `cursor-sdk` 调同一 Agent | [Glossary](./cursor-glossary#cursor-sdk) |
 
 ---

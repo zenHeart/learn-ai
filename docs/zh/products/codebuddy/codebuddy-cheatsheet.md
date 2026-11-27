@@ -181,8 +181,8 @@ codebuddy mcp add --scope project --transport http http-server https://example.c
 | CodeBuddy 插件 | 装进已有 IDE 的扩展 | [术语表](./codebuddy-glossary#codebuddy-插件) |
 | CodeBuddy Code | 终端 agent，命令 `codebuddy` | [术语表](./codebuddy-glossary#codebuddy-code) |
 | WorkBuddy | 办公工作台，不是编码主线 | [术语表](./codebuddy-glossary#workbuddy) |
-| 国内站 / 国际站 | 两套文档和登录域 | [术语表](./codebuddy-glossary#国内站--国际站) |
-| `CODEBUDDY.md` | 可迁移的指令文件 | [术语表](./codebuddy-glossary#codebuddymd) |
+| 国内站 / 国际站 | 两套文档和登录域 | [术语表](./codebuddy-glossary#国内站-国际站) |
+| `CODEBUDDY.md` | 可迁移的指令文件 | [术语表](./codebuddy-glossary#codebuddy-md) |
 
 ## 常见错误
 

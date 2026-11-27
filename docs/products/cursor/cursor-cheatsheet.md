@@ -138,7 +138,7 @@ One sentence each. Longer definitions: [glossary](./cursor-glossary).
 | **Design Mode** | Click / draw / voice in the Agents Window browser | [Glossary](./cursor-glossary#design-mode) |
 | **Origin** | Cursor git forge; claim a codebase name | [Glossary](./cursor-glossary#origin) |
 | **Security Agents** | PR reviewer + cron scanner; team pool | [Glossary](./cursor-glossary#security-agents) |
-| **PR Routing** | Assign reviewers; maybe auto-approve | [Glossary](./cursor-glossary#pr-routing--approval) |
+| **PR Routing** | Assign reviewers; maybe auto-approve | [Glossary](./cursor-glossary#pr-routing-approval) |
 | **SDK** | Same agent from `@cursor/sdk` / `cursor-sdk` | [Glossary](./cursor-glossary#cursor-sdk) |
 
 ---

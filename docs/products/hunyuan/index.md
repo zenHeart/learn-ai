@@ -116,7 +116,7 @@ Canonical table: [TokenHub model list](https://cloud.tencent.com/document/produc
 | HY-Image-V3.0 | `hy-image-v3.0` | — | T2I / I2I |
 | HY-3D-3.1 | `hy-3d-3.1` | — | T23D / I23D |
 
-Hosted Hy3: **1 / 4 / 0.25** CNY per million tokens (input / output / cache hit). Open weights are a separate path: [tutorial](./hunyuan.md#open-weights).
+Hosted Hy3: **1 / 4 / 0.25** CNY per million tokens (input / output / cache hit). Open weights are a separate path: [tutorial](./hunyuan.md#_5-open-weights).
 
 ## Out of scope
 

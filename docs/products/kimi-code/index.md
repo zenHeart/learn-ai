@@ -29,9 +29,9 @@ Official first-level entries first. This directory **only expands Kimi Code**. C
 | **Kimi Code** (landing) | [www.kimi.com/code](https://www.kimi.com/code) | This directory |
 | **Kimi Code docs hub** | [www.kimi.com/code/docs](https://www.kimi.com/code/docs/) | This page |
 | **Kimi Code CLI** | [Product docs · Getting started](https://www.kimi.com/code/docs/kimi-code-cli/guides/getting-started) · [CLI docs](https://moonshotai.github.io/kimi-code/en/guides/getting-started) | [Tutorial](./kimi-code.md) |
-| **Kimi Code for VS Code** | [Product docs · Quick start](https://www.kimi.com/code/docs/kimi-code-for-vscode/getting-started) · [Marketplace](https://marketplace.visualstudio.com/items?itemName=moonshot-ai.kimi-code) | [Tutorial · VS Code](./kimi-code.md#kimi-code-for-vs-code) |
+| **Kimi Code for VS Code** | [Product docs · Quick start](https://www.kimi.com/code/docs/kimi-code-for-vscode/getting-started) · [Marketplace](https://marketplace.visualstudio.com/items?itemName=moonshot-ai.kimi-code) | [Tutorial · VS Code](./kimi-code.md#_6-kimi-code-for-vs-code) |
 | **Kimi Code console** | [www.kimi.com/code/console](https://www.kimi.com/code/console) | Map row: quota, API keys, devices |
-| **Kimi Code API** (third-party tools) | Base URL table on the hub | [Tutorial · API](./kimi-code.md#use-kimi-code-from-third-party-tools) · [Cheatsheet](./kimi-code-cheatsheet.md) |
+| **Kimi Code API** (third-party tools) | Base URL table on the hub | [Tutorial · API](./kimi-code.md#_8-use-kimi-code-from-third-party-tools) · [Cheatsheet](./kimi-code-cheatsheet.md) |
 | **Kimi** (web / app) | [www.kimi.com](https://www.kimi.com) · [comparison](https://www.kimi.com/zh-hans/help/others/product-comparison) | One row → [Kimi family](/products/kimi/) (#70) |
 | **Kimi Work** | [comparison](https://www.kimi.com/zh-hans/help/others/product-comparison) · [downloads](https://www.kimi.com/zh-cn/products/download) | One row → [Kimi family](/products/kimi/) |
 | **Kimi Claw** | [comparison](https://www.kimi.com/zh-hans/help/others/product-comparison) | One row → [Kimi family](/products/kimi/) |
@@ -85,8 +85,8 @@ What do I want to do?
 | Stage | Read | Goal |
 |-------|------|------|
 | 1. Install and talk | [Tutorial · install and login](./kimi-code.md) | First conversation in 15 minutes |
-| 2. Let it edit | [Tutorial · TUI and approvals](./kimi-code.md#interaction-approvals-and-three-permission-modes) | Plan / YOLO / Auto |
-| 3. Pick the door | [Tutorial · VS Code / ACP / API](./kimi-code.md#kimi-code-for-vs-code) | Do not enter the wrong product |
+| 2. Let it edit | [Tutorial · TUI and approvals](./kimi-code.md#_4-interaction-approvals-and-three-permission-modes) | Plan / YOLO / Auto |
+| 3. Pick the door | [Tutorial · VS Code / ACP / API](./kimi-code.md#_6-kimi-code-for-vs-code) | Do not enter the wrong product |
 | 4. Look up flags | [Cheatsheet](./kimi-code-cheatsheet.md) | Commands, slash, model IDs, Base URLs |
 | 5. Coming from the old CLI | [Migration appendix](./kimi-code.md#appendix-migrate-from-python-kimi-cli) | `kimi migrate` |
 

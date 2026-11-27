@@ -15,12 +15,12 @@ role: map
 
 | Official name | Official URL | This site |
 |---------------|--------------|-----------|
-| Claude | https://claude.com/ | [Claude](/products/ai-coding/claude/) |
-| Cursor | https://cursor.com/ | [Cursor](/products/ai-coding/cursor/) |
-| Gemini | https://gemini.google.com/ | [Gemini](/products/ai-coding/gemini/) |
-| Grok | https://grok.com/ | [Grok](/products/ai-coding/grok/) |
-| Copilot | https://github.com/features/copilot | [Copilot](/products/ai-coding/copilot/) |
-| Codex | https://openai.com/codex | [Codex](/products/ai-coding/codex/) |
+| Claude | https://claude.com/ | [Claude](/products/claude/) |
+| Cursor | https://cursor.com/ | [Cursor](/products/cursor/) |
+| Gemini | https://gemini.google.com/ | [Gemini](/products/gemini/) |
+| Grok | https://grok.com/ | [Grok](/products/grok/) |
+| Copilot | https://github.com/features/copilot | [Copilot](/products/copilot/) |
+| Codex | https://openai.com/codex | [Codex](/products/codex/) |
 | Pi | https://pi.dev/ | [Pi](/products/pi-agent/) |
 | OpenClaw | https://openclaw.ai/ | [OpenClaw](/products/openclaw/) |
 | Figma AI | https://www.figma.com/ai/ | [Figma AI](/products/figma-ai/) |
@@ -40,6 +40,6 @@ role: map
 | Lovable | https://lovable.dev/ | App from natural language | Directory row |
 | DeepWiki | https://deepwiki.com/ | GitHub repo as wiki | Directory row |
 | fish.audio | https://fish.audio/ | Text to speech | Directory row |
-| Ollama | https://ollama.com/ | Local models | Link [Ollama](/products/tools/ollama) (no install here) |
+| Ollama | https://ollama.com/ | Local models | Link [Ollama](/products/ollama) (no install here) |
 
 Taobao / Douyin / WeChat / ECS: **out of scope**.

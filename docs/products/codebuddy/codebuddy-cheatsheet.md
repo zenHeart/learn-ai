@@ -182,7 +182,7 @@ One-line hooks. Definitions live in the [Glossary](./codebuddy-glossary).
 | CodeBuddy Code | Terminal agent, `codebuddy` | [Glossary](./codebuddy-glossary#codebuddy-code) |
 | WorkBuddy | Office workbench, not the coding path | [Glossary](./codebuddy-glossary#workbuddy) |
 | CN / intl sites | Two docs and login domains | [Glossary](./codebuddy-glossary#cn-vs-intl-sites) |
-| `CODEBUDDY.md` | Migratable instruction file | [Glossary](./codebuddy-glossary#codebuddymd) |
+| `CODEBUDDY.md` | Migratable instruction file | [Glossary](./codebuddy-glossary#codebuddy-md) |
 
 ## Common errors
 

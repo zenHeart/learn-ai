@@ -172,7 +172,7 @@ Requirements for the form:
 
 frontmatter 三个字段：
 
-- `mode` — 用哪种模式执行（`ask` / `edit` / `agent`，概念见[术语表](./copilot-glossary#ask--edit--agent-三种模式)）
+- `mode` — 用哪种模式执行（`ask` / `edit` / `agent`，概念见[术语表](./copilot-glossary#ask-edit-agent-三种模式)）
 - `tools` — 允许使用的工具，清单见 [Cheatsheet · 工具集](./copilot-cheatsheet#工具集与上下文引用)
 - `description` — 一句话说明用途，会显示在斜杠命令列表里
 

@@ -65,7 +65,7 @@ One line per term. Full definitions are in the [Glossary](./codex-glossary) — 
 | Compaction | Lossy compression of older context | [→](./codex-glossary#sessions-and-compaction) |
 | Web search mode | `disabled` / `cached` / `indexed` / `live` enum | [→](./codex-glossary#web-search-modes) |
 | `codex exec` | One-shot non-interactive run | [→](./codex-glossary#non-interactive-mode-codex-exec) |
-| requirements.toml | Admin policy that narrows what's selectable | [→](./codex-glossary#requirementstoml-managed-policy) |
+| requirements.toml | Admin policy that narrows what's selectable | [→](./codex-glossary#requirements-toml-managed-policy) |
 | Chat / Work / Codex | Three ways of working in one app | [→](./codex-glossary#chat-work-codex) |
 | ChatGPT Work | Knowledge-work agent that finishes a reviewable file | [→](./codex-glossary#chatgpt-work) |
 | Sites | ChatGPT-hosted websites and apps (public beta) | [→](./codex-glossary#sites) |

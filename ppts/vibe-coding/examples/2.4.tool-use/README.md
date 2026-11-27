@@ -59,7 +59,7 @@
 claude --verbose  -p '今天武汉天气' --output-format json
 ```
 
-输出参考 [claude-output](/claude-output.json)
+输出参考 [claude-output](../../public/claude-output.json)
 
 
 ## 5. 核心要点

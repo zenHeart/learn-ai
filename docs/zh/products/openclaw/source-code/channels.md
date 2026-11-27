@@ -363,5 +363,5 @@ openclaw gateway --verbose
 ## 9. 延伸阅读
 
 - [飞书接入实战](../feishu.md)
-- [Gateway 架构](./architecture.md#2-gateway消息中枢)
+- [Gateway 架构](./architecture.md#_2-gateway-消息中枢)
 - [OpenClaw 官方通道文档](https://docs.openclaw.ai/channels)

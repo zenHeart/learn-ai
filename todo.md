@@ -36,9 +36,9 @@
 
 ### Task 86: Prerequisite Context
 
-- [ ] Add "New to this concept?" callouts with links to [LLM Fundamentals](../tech/fundamentals/LLM.md)
-- [ ] Link [API Integration Guide](../integration/apis/index.md) when APIs first mentioned
-- [ ] Link [Streaming Guide](../tech/frontend/streaming.md) when streaming first mentioned
+- [ ] Add "New to this concept?" callouts with links to [LLM Fundamentals](./docs/tech/fundamentals/LLM.md)
+- [ ] Link [API Integration Guide](./docs/integration/apis/index.md) when APIs first mentioned
+- [ ] Link [Streaming Guide](./docs/tech/frontend/streaming.md) when streaming first mentioned
 
 ---
 

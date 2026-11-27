@@ -17,10 +17,10 @@ role: cheatsheet
 
 | 术语 | 一句话 |
 |------|--------|
-| [通义灵码 / Qoder CN](./lingma-glossary#通义灵码--qoder-cn) | 阿里云编码助手；2026-05-20 更名 |
-| [Qoder CN IDE](./lingma-glossary#qoder-cn-ide--lingma-ide) | 独立 IDE，营销站仍写 Lingma IDE |
+| [通义灵码 / Qoder CN](./lingma-glossary#通义灵码-qoder-cn) | 阿里云编码助手；2026-05-20 更名 |
+| [Qoder CN IDE](./lingma-glossary#qoder-cn-ide-lingma-ide) | 独立 IDE，营销站仍写 Lingma IDE |
 | [IDE 插件](./lingma-glossary#ide-插件) | JetBrains / VS Code / Visual Studio |
-| [智能问答 / 文件编辑 / 智能体](./lingma-glossary#智能问答--文件编辑--智能体) | 三种会话模式，不是三个产品 |
+| [智能问答 / 文件编辑 / 智能体](./lingma-glossary#智能问答-文件编辑-智能体) | 三种会话模式，不是三个产品 |
 | [NES](./lingma-glossary#nes-行间建议预测) | 下一处修改预测 |
 | [Credits](./lingma-glossary#credits) | 2026-05-20 起的用量单位 |
 | [通义千问 / 百炼](./lingma-glossary#不是什么) | 同厂其它产品，本目录不写 |
@@ -39,7 +39,7 @@ role: cheatsheet
 | 安装总入口 | [安装指南](https://help.aliyun.com/zh/lingma/installation-guide) | IDE + JetBrains + VS Code 逐步说明 |
 | 登录总入口 | [安装和登录](https://help.aliyun.com/zh/lingma/installation-and-login-guide/) | 个人 / 企业标准 / 企业专属 |
 
-逐步原文见 [教程 · 第 1 步](./lingma#第-1-步装上)。
+逐步原文见 [教程 · 第 1 步](./lingma#第-1-步-装上)。
 
 ## 兼容 IDE 和系统
 

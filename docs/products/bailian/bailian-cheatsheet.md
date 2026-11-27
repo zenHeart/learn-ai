@@ -133,12 +133,12 @@ One line each; definitions on the glossary page.
 |------|------|
 | [Model Studio](./bailian-glossary#model-studio) | Platform, not a chat window |
 | [Qwen](./bailian-glossary#qwen) | Model family and another product |
-| [Lingma / Qoder CN](./bailian-glossary#lingma--qoder-cn) | IDE |
+| [Lingma / Qoder CN](./bailian-glossary#lingma-qoder-cn) | IDE |
 | [DashScope](./bailian-glossary#dashscope) | Legacy API brand; the env var remains |
 | [Workspace](./bailian-glossary#workspace) | Isolation for ACL and bills |
 | [Three protocols](./bailian-glossary#three-call-protocols) | OpenAI / Anthropic / DashScope |
 | [Token Plan vs Coding Plan](./bailian-glossary#token-plan-vs-coding-plan) | Two subscriptions that cannot migrate |
-| [Agent 1.0 vs 2.0](./bailian-glossary#agent-10-vs-20) | No upgrade path |
+| [Agent 1.0 vs 2.0](./bailian-glossary#agent-1-0-vs-2-0) | No upgrade path |
 | [Two CLIs](./bailian-glossary#model-studio-cli-vs-alibaba-cloud-cli) | `bl` ≠ `aliyun bailian` |
 
 ## Sources

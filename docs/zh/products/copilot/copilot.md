@@ -76,7 +76,7 @@ Copilot 不是一个界面，是四类入口。**选错入口是新手最大的�
 // 返回按 lastActiveAt 降序排序的数组
 ```
 
-比写"处理用户"有用得多——原因和写法见 [Cookbook · 在编辑器里写代码](./copilot-cookbook#在编辑器里写代码补全--行内-chat)。
+比写"处理用户"有用得多——原因和写法见 [Cookbook · 在编辑器里写代码](./copilot-cookbook#在编辑器里写代码-补全-行内-chat)。
 
 ### 3.2 Chat：先学会选模式
 
@@ -92,7 +92,7 @@ Chat 有三档自主程度，**这是整份文档里最需要形成肌肉记忆�
 
 判断口诀：**你能不能一眼看出它做错了。** 能 → 往 Agent 走；不能 → 退回 Edit 甚至 Ask。
 
-深入解释见[术语表 · Ask / Edit / Agent](./copilot-glossary#ask--edit--agent-三种模式)，标准流程见 [Cookbook · 让 Chat 干多文件改动](./copilot-cookbook#让-chat-干多文件改动)。
+深入解释见[术语表 · Ask / Edit / Agent](./copilot-glossary#ask-edit-agent-三种模式)，标准流程见 [Cookbook · 让 Chat 干多文件改动](./copilot-cookbook#让-chat-干多文件改动)。
 
 ### 3.3 给 Chat 加上下文：`@` 和 `#`
 
@@ -122,7 +122,7 @@ copilot            # 启动交互式会话
 
 ### 3.5 云端：Cloud agent
 
-在 GitHub Issue 或网页端派任务，它开分支、改代码、开 PR。适合"边界清楚、耗时、不需要你随时介入"的活。写任务描述的要点见 [Cookbook · 把任务扔到云端](./copilot-cookbook#把任务扔到云端cloud-agent)。
+在 GitHub Issue 或网页端派任务，它开分支、改代码、开 PR。适合"边界清楚、耗时、不需要你随时介入"的活。写任务描述的要点见 [Cookbook · 把任务扔到云端](./copilot-cookbook#把任务扔到云端-cloud-agent)。
 
 > 注意它曾叫 "coding agent"，官方已改称 cloud agent；另外 Chat 里的 **Agent 模式**跑在你本地，和 Cloud agent 不是一回事。
 
@@ -152,13 +152,13 @@ copilot            # 启动交互式会话
 
 判断标准：**同一句话你在 prompt 里写过三次以上，就该写进自定义指令。**
 
-写法要点和进阶（路径级指令、`AGENTS.md`、提示文件 frontmatter）见 [Cookbook · 沉淀项目规范](./copilot-cookbook#沉淀项目规范自定义指令) 和 [Cheatsheet · 自定义指令](./copilot-cheatsheet#自定义指令)。
+写法要点和进阶（路径级指令、`AGENTS.md`、提示文件 frontmatter）见 [Cookbook · 沉淀项目规范](./copilot-cookbook#沉淀项目规范-自定义指令) 和 [Cheatsheet · 自定义指令](./copilot-cheatsheet#自定义指令)。
 
 ## 第 5 步：接外部工具（MCP）
 
 需要 Copilot 访问数据库、内部 API、第三方服务时，接 MCP 服务器。接好后它提供的工具出现在 `#` 列表里，和内置工具一样用。
 
-> **重要时效提醒**：GitHub App 形态的 **Copilot Extensions 已于 2025-11-10 日落**，官方替代方案就是 MCP。旧教程里"用 `@扩展名` 调用扩展"已失效。VS Code 客户端侧的 Chat 扩展**不受影响，仍然支持**。详情见[术语表 · MCP](./copilot-glossary#mcpmodel-context-protocol)。
+> **重要时效提醒**：GitHub App 形态的 **Copilot Extensions 已于 2025-11-10 日落**，官方替代方案就是 MCP。旧教程里"用 `@扩展名` 调用扩展"已失效。VS Code 客户端侧的 Chat 扩展**不受影响，仍然支持**。详情见[术语表 · MCP](./copilot-glossary#mcp-model-context-protocol)。
 
 ## 第 6 步：养成安全习惯
 

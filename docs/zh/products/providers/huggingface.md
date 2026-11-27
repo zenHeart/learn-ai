@@ -67,7 +67,7 @@ const output = await hf.featureExtraction({
 
 你可以在**用户浏览器中直接**运行模型，无需服务器成本。
 
-**查看详细指南**: [前端 ML (Transformers.js)](../frontend-ml/transformersjs.md)
+**查看详细指南**: [前端 ML (Transformers.js)](../../integration/frontend-ml/transformersjs.md)
 
 ### 基础浏览器示例
 
@@ -89,5 +89,5 @@ const result = await classifier('I love using open source tools!');
 
 ## 下一步
 
-- 了解 [**流式传输**](./streaming.md) 模式。
-- 探索 [**前端 ML**](../frontend-ml/index.md) 以进行基于浏览器的 AI。
+- 了解 [**流式传输**](../../integration/apis/streaming.md) 模式。
+- 探索 [**前端 ML**](../../integration/frontend-ml/index.md) 以进行基于浏览器的 AI。

@@ -93,7 +93,7 @@ Gemini 走 [structured output](https://ai.google.dev/gemini-api/docs/structured-
 | 你在做 | 用什么 |
 |---|---|
 | Next / Node 产品，OpenAI 兼容端点 | 上面的 `json_schema` |
-| Vercel AI SDK | 框架的 `generateObject` / schema（见 [Vercel AI SDK](/zh/integration/frameworks/vercel-ai-sdk)） |
+| Vercel AI SDK | 框架的 `generateObject` / schema（见 [Vercel AI SDK](/zh/products/frameworks/vercel-ai-sdk)） |
 | 只要助手在仓库里吐一段 JSON 给你看 | 对话里写字段即可，不必上 API |
 | 还在用 `json_object` 旧代码 | 当过渡；新代码不要再加 |
 

@@ -133,12 +133,12 @@ Batch 为实时价的 50%，且**不能**用免费额度 / 节省计划 / 资源
 |------|------|
 | [百炼 / Model Studio](./bailian-glossary#百炼-model-studio) | 平台，不是聊天窗口 |
 | [千问](./bailian-glossary#千问-qwen) | 模型，也是另一款产品 |
-| [灵码 / Qoder CN](./bailian-glossary#灵码--qoder-cn) | IDE |
+| [灵码 / Qoder CN](./bailian-glossary#灵码-qoder-cn) | IDE |
 | [DashScope](./bailian-glossary#dashscope) | 旧接口品牌；变量名还在 |
 | [业务空间](./bailian-glossary#业务空间-workspace) | 隔离权限和账单 |
 | [三种协议](./bailian-glossary#三种调用协议) | OpenAI / Anthropic / DashScope |
 | [Token Plan vs Coding Plan](./bailian-glossary#token-plan-vs-coding-plan) | 两套不能迁移的订阅 |
-| [Agent 1.0 vs 2.0](./bailian-glossary#agent-10-vs-20) | 不能升级，只能新建 |
+| [Agent 1.0 vs 2.0](./bailian-glossary#agent-1-0-vs-2-0) | 不能升级，只能新建 |
 | [百炼 CLI vs 阿里云 CLI](./bailian-glossary#百炼-cli-vs-阿里云-cli) | `bl` ≠ `aliyun bailian` |
 
 ## 高质量信息源

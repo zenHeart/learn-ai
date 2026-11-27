@@ -22,7 +22,7 @@ pageClass: wide-figures
 - **Who**: people who write frontend code, have used a command line, and already use or plan to use coding agents such as Claude Code and Codex. It is fine if you have never touched Cindy or heard terms such as harness and device link; this page explains each one the first time it appears.
 - **Prerequisites**: a macOS, Windows or Linux computer; one source of models (an existing subscription, your own API key, a local model, or Cindy's official model service after signing in — pick one of the four). A phone is optional.
 - **Non-goals**:
-  - It does not teach how to use Claude Code, Codex or Pi themselves. Cindy only puts them inside; for usage see [Claude](../claude/), [Codex](../codex/) and [Pi](../pi-coding-agent).
+  - It does not teach how to use Claude Code, Codex or Pi themselves. Cindy only puts them inside; for usage see [Claude](../claude/), [Codex](../codex/) and [Pi](../pi-agent).
   - It does not teach self-hosting a backend. The repository README states that the backend is "Not in this repo"; by default the client connects to the official cloud service.
   - It does not teach building from source or reading the source; that is the job of the [source code walkthrough](./source).
   - It does not cover the Team and Enterprise editions. The official home page says "coming soon" and "contact us"; individuals have no use for them.
@@ -595,7 +595,7 @@ Two reminders from the repository's usage support document: the community can he
 
 ## Next steps
 
-1. **Learn the harnesses themselves well.** How far Cindy can take you depends on how well you know Claude Code, Codex and Pi; see [Claude](../claude/), [Codex](../codex/) and [Pi](../pi-coding-agent).
+1. **Learn the harnesses themselves well.** How far Cindy can take you depends on how well you know Claude Code, Codex and Pi; see [Claude](../claude/), [Codex](../codex/) and [Pi](../pi-agent).
 2. **Want to know how it connects to the three engines.** Read the [source code walkthrough](./source), focusing on "Key mechanism 1: how Cindy drives the three harnesses".
 3. **Choosing a tool, or want to help improve it.** Go back to the [learning map](./index) to see how to choose between it and other tools; the repository accepts pull requests, every commit needs a DCO sign-off, and no CLA is required.
 
@@ -613,7 +613,7 @@ Two reminders from the repository's usage support document: the community can he
 
 - [Learning map](./index): the product family, the comparison with the alternatives, the quick decision table.
 - [Source code walkthrough](./source): the repository map, the data flow of one task, where Codex plugs in, how device connection and Orca are implemented.
-- [Claude](../claude/), [Codex](../codex/), [Pi](../pi-coding-agent): the three harnesses Cindy puts inside.
+- [Claude](../claude/), [Codex](../codex/), [Pi](../pi-agent): the three harnesses Cindy puts inside.
 - [T3 Code](../t3code/): also a multi-agent workspace; useful for comparison.
 - [Tailscale](../tailscale/), [UU Remote](../uu-remote/): remote control and networking tools; compare them with Cindy's remote desktop and device connection.
 - [Codex cloud agent](../codex/dot): another approach, with tasks running permanently in the cloud; compare it with Cindy's "your computer is the server".

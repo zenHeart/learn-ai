@@ -563,7 +563,7 @@ openclaw acp bindings list
 
 ## 12. 延伸阅读
 
-- [Gateway 架构](./architecture.md#2-gateway消息中枢)
+- [Gateway 架构](./architecture.md#_2-gateway-消息中枢)
 - [智能体引擎](./agents.md)
 - [会话管理](./sessions.md)
 - [插件系统](./plugins.md)

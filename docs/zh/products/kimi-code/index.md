@@ -29,14 +29,14 @@ role: map
 | **Kimi Code**（产品落地） | [www.kimi.com/code](https://www.kimi.com/code) | 本目录主路径 |
 | **Kimi Code 文档总览** | [www.kimi.com/code/docs](https://www.kimi.com/code/docs/) | 本页 |
 | **Kimi Code CLI** | [产品文档 · 开始使用](https://www.kimi.com/code/docs/kimi-code-cli/guides/getting-started) · [CLI 文档站](https://moonshotai.github.io/kimi-code/zh/guides/getting-started) | [教程](./kimi-code.md) |
-| **Kimi Code for VS Code** | [产品文档 · 快速开始](https://www.kimi.com/code/docs/kimi-code-for-vscode/getting-started) · [Marketplace](https://marketplace.visualstudio.com/items?itemName=moonshot-ai.kimi-code) | [教程 · VS Code](./kimi-code.md#kimi-code-for-vs-code) |
+| **Kimi Code for VS Code** | [产品文档 · 快速开始](https://www.kimi.com/code/docs/kimi-code-for-vscode/getting-started) · [Marketplace](https://marketplace.visualstudio.com/items?itemName=moonshot-ai.kimi-code) | [教程 · VS Code](./kimi-code.md#_6-kimi-code-for-vs-code) |
 | **Kimi Code 控制台** | [www.kimi.com/code/console](https://www.kimi.com/code/console) | 地图一行：额度、API Key、设备 |
-| **Kimi Code API**（接到第三方工具） | 总览里的 Base URL 表 | [教程 · API](./kimi-code.md#把-kimi-code-接到第三方工具) · [速查](./kimi-code-cheatsheet.md) |
+| **Kimi Code API**（接到第三方工具） | 总览里的 Base URL 表 | [教程 · API](./kimi-code.md#_8-把-kimi-code-接到第三方工具) · [速查](./kimi-code-cheatsheet.md) |
 | **Kimi**（网页 / App） | [www.kimi.com](https://www.kimi.com) · [产品对照](https://www.kimi.com/zh-hans/help/others/product-comparison) | 一行 → [Kimi 家族](/zh/products/kimi/)（#70） |
 | **Kimi Work** | [产品对照](https://www.kimi.com/zh-hans/help/others/product-comparison) · [下载页桌面端](https://www.kimi.com/zh-cn/products/download) | 一行 → [Kimi 家族](/zh/products/kimi/) |
 | **Kimi Claw** | [产品对照](https://www.kimi.com/zh-hans/help/others/product-comparison) | 一行 → [Kimi 家族](/zh/products/kimi/) |
 | **Kimi 开放平台** | [platform.moonshot.cn](https://platform.moonshot.cn/) · `platform.kimi.com` / `platform.kimi.ai` | 一行：按量 API，不是本目录 |
-| 旧版 Python **kimi-cli** | [What's New 对照表](https://www.kimi.com/code/docs/kimi-code/whats-new) | [教程附录](./kimi-code.md#附录从-python-kimi-cli-迁移) |
+| 旧版 Python **kimi-cli** | [What's New 对照表](https://www.kimi.com/code/docs/kimi-code/whats-new) | [教程附录](./kimi-code.md#附录-从-python-kimi-cli-迁移) |
 
 来源：[产品对照](https://www.kimi.com/zh-hans/help/others/product-comparison)、[Kimi Code 总览](https://www.kimi.com/code/docs/)、[下载页](https://www.kimi.com/zh-cn/products/download)。
 
@@ -85,10 +85,10 @@ role: map
 | 阶段 | 读什么 | 目标 |
 |------|--------|------|
 | 1. 装上能跑 | [教程 · 安装与登录](./kimi-code.md) | 15 分钟内第一次对话 |
-| 2. 敢让它改代码 | [教程 · TUI 与审批](./kimi-code.md#交互审批与三种权限模式) | 分清 Plan / YOLO / Auto |
-| 3. 选对入口 | [教程 · VS Code / ACP / API](./kimi-code.md#kimi-code-for-vs-code) | 不要进错门 |
+| 2. 敢让它改代码 | [教程 · TUI 与审批](./kimi-code.md#_4-交互、审批与三种权限模式) | 分清 Plan / YOLO / Auto |
+| 3. 选对入口 | [教程 · VS Code / ACP / API](./kimi-code.md#_6-kimi-code-for-vs-code) | 不要进错门 |
 | 4. 回查参数 | [速查表](./kimi-code-cheatsheet.md) | 命令、slash、模型 ID、Base URL |
-| 5. 从旧 CLI 过来 | [迁移附录](./kimi-code.md#附录从-python-kimi-cli-迁移) | `kimi migrate`，不要继续维护 Python 线 |
+| 5. 从旧 CLI 过来 | [迁移附录](./kimi-code.md#附录-从-python-kimi-cli-迁移) | `kimi migrate`，不要继续维护 Python 线 |
 
 ## 功能速查
 

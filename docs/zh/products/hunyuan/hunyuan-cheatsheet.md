@@ -97,7 +97,7 @@ role: cheatsheet
 
 | 词 | 钩子 |
 |----|------|
-| [Hy / 混元](./hunyuan-glossary.md#hy--混元) | 模型家族，不是 App |
+| [Hy / 混元](./hunyuan-glossary.md#hy-混元) | 模型家族，不是 App |
 | [Hy3](./hunyuan-glossary.md#hy3) | 当前旗舰语言模型 |
 | [TokenHub](./hunyuan-glossary.md#tokenhub) | 云上网关，卖多家模型 |
 | [1729](./hunyuan-glossary.md#两套云文档) | 老混元 API 树 |

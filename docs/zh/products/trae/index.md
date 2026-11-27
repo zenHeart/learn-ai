@@ -32,7 +32,7 @@ role: map
 | **TRAE Enterprise** | [www.trae.ai/enterprise](https://www.trae.ai/enterprise) | 地图一行：团队采购 |
 | **TraeCode CLI** | 企业页原文 **coming soon** | 地图一行：未上线，禁止编命令 |
 | **TRAE Editor for Unity** | [中国站教程](https://docs.trae.cn/ide_trae-editor-for-unity-tutorial.md) | 地图一行：Unity 插件 |
-| **中国站 TraeCode / TraeWork** | [www.trae.cn](https://www.trae.cn/) · 快速开始链 [www.trae.com.cn](https://www.trae.com.cn) · [docs.trae.cn](https://docs.trae.cn/ide_what-is-trae-code) | [教程 · 分表面安装](./trae.md#1-选表面中国站-vs-国际站) |
+| **中国站 TraeCode / TraeWork** | [www.trae.cn](https://www.trae.cn/) · 快速开始链 [www.trae.com.cn](https://www.trae.com.cn) · [docs.trae.cn](https://docs.trae.cn/ide_what-is-trae-code) | [教程 · 分表面安装](./trae.md#_1-选表面-中国站-vs-国际站) |
 | **火山引擎 TRAE** | [volcengine.com/product/trae](https://www.volcengine.com/product/trae) | 地图一行：CN 云产品位 |
 | **豆包** | 另 issue #79 | 一行 → 将有的 [豆包家族](/zh/products/doubao/) |
 | **扣子 Coze** | 另 issue #81 | 一行 → 将有的 [扣子家族](/zh/products/coze/) |
@@ -91,9 +91,9 @@ TRAE（品牌）
 
 | 阶段 | 读什么 | 目标 |
 |------|--------|------|
-| 1. 选对表面 | [教程 · 中国站 vs 国际站](./trae.md#1-选表面中国站-vs-国际站) | 不要装错站、登错号 |
+| 1. 选对表面 | [教程 · 中国站 vs 国际站](./trae.md#_1-选表面-中国站-vs-国际站) | 不要装错站、登错号 |
 | 2. 装上能开项目 | [教程 · 安装与第一项目](./trae.md) | 从官方下载页装上，打开本地文件夹或克隆仓库 |
-| 3. 分清两种模式 | [教程 · IDE / SOLO](./trae.md#5-切换-ide-模式与-solo-模式) | 左上角切换，不要把 SOLO 当成 TraeWork |
+| 3. 分清两种模式 | [教程 · IDE / SOLO](./trae.md#_5-切换-ide-模式与-solo-模式) | 左上角切换，不要把 SOLO 当成 TraeWork |
 | 4. 回查入口 | [速查表](./trae-cheatsheet.md) | OS、设备上限、官方 URL |
 
 ## 功能速查

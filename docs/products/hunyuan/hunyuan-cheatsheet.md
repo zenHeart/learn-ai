@@ -97,7 +97,7 @@ One line each. Definitions: [glossary](./hunyuan-glossary.md).
 
 | Term | Hook |
 |------|------|
-| [Hy / Hunyuan](./hunyuan-glossary.md#hy--hunyuan) | Model family, not an app |
+| [Hy / Hunyuan](./hunyuan-glossary.md#hy-hunyuan) | Model family, not an app |
 | [Hy3](./hunyuan-glossary.md#hy3) | Current flagship LM |
 | [TokenHub](./hunyuan-glossary.md#tokenhub) | Multi-vendor gateway |
 | [1729](./hunyuan-glossary.md#two-cloud-doc-trees) | Older Hunyuan API tree |

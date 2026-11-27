@@ -77,7 +77,7 @@ ALWAYS 使用 web_search。CRITICAL: 必须再检查一遍。
 | 又搜又读，迟迟不答 | 停止条件 + 检索预算 |
 | 工具乱触发 | 删 MUST，改成「何时用 / 何时不用」 |
 | 输出突然变成长篇散文 | 显式要长度和格式；Claude 近期型号对 verbosity 要单独写 |
-| 旧 JSON 头 prefill 报 400 | 不要再 prefill；走 [Schema](/zh/tech/prompt/json-prompt-best-practices) |
+| 旧 JSON 头 prefill 报 400 | 不要再 prefill；走 [Schema](/zh/products/prompt/json-prompt-best-practices) |
 
 ## 不是本页
 
@@ -87,4 +87,4 @@ ALWAYS 使用 web_search。CRITICAL: 必须再检查一遍。
 
 ## 下一步
 
-附录才是查阅别人怎么写系统提示：[System Prompts](/zh/tech/prompt/system-prompts-collection)。日常任务仍回 [怎么写](/zh/tech/prompt/)。
+附录才是查阅别人怎么写系统提示：[System Prompts](/zh/products/prompt/system-prompts-collection)。日常任务仍回 [怎么写](/zh/tech/prompt/)。

@@ -46,7 +46,7 @@ Glossary index (one line each; details in the [glossary](./coze-glossary.md)):
 | [Coze](./coze-glossary.md#coze) | Workspace |
 | [Coze Programming](./coze-glossary.md#coze-programming) | Builder |
 | [Low-code agent](./coze-glossary.md#low-code-agent) | Formerly Bot |
-| [Workflow / chatflow](./coze-glossary.md#workflow--chatflow) | Canvas |
+| [Workflow / chatflow](./coze-glossary.md#workflow-chatflow) | Canvas |
 | [Plugin](./coze-glossary.md#plugin) | API toolset |
 | [Skill](./coze-glossary.md#skill) | `SKILL.md` |
 | [Knowledge](./coze-glossary.md#knowledge) | Static retrieval |

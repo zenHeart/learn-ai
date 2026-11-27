@@ -21,7 +21,7 @@ role: tutorial
 | “Tencent’s AI” in a browser | Usually [Yuanbao](https://yuanbao.tencent.com/) | Leave. Issue #76 |
 | IDE completion / repo agent | [CodeBuddy](https://www.codebuddy.cn/) | Leave. Issue #78 |
 | Your service needs `chat/completions` | **TokenHub + `hy3`** | Keep reading |
-| Download weights and serve | [Tencent-Hunyuan/Hy3](https://github.com/Tencent-Hunyuan/Hy3) | Jump to [Open weights](#open-weights) |
+| Download weights and serve | [Tencent-Hunyuan/Hy3](https://github.com/Tencent-Hunyuan/Hy3) | Jump to [Open weights](#_5-open-weights) |
 
 The official site is [hunyuan.tencent.com](https://hunyuan.tencent.com/) (same site: [hy.tencent.com](https://hy.tencent.com/)). Marketing has moved from Hunyuan to **Hy**; APIs and repos still use both names.
 

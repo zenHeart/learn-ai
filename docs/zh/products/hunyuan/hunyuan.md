@@ -21,7 +21,7 @@ role: tutorial
 | 「腾讯那个 AI」网页聊天 | 多半是 [元宝](https://yuanbao.tencent.com/) | 离开本页，见 #76 |
 | IDE 里补全 / 改仓库 | [CodeBuddy](https://www.codebuddy.cn/) | 离开本页，见 #78 |
 | 自己的服务要 `chat/completions` | **TokenHub + `hy3`** | 继续往下 |
-| 下载权重自己 serve | [Tencent-Hunyuan/Hy3](https://github.com/Tencent-Hunyuan/Hy3) | 跳到 [开源权重](#开源权重) |
+| 下载权重自己 serve | [Tencent-Hunyuan/Hy3](https://github.com/Tencent-Hunyuan/Hy3) | 跳到 [开源权重](#_5-开源权重) |
 
 混元官网是 [hunyuan.tencent.com](https://hunyuan.tencent.com/)（同站 [hy.tencent.com](https://hy.tencent.com/)）。品牌文案已从 Hunyuan 迁到 **Hy**；API 和仓库里两套名字都还在。
 

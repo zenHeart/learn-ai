@@ -337,6 +337,6 @@ openclaw gateway --verbose | grep <plugin-id>
 
 ## 10. 延伸阅读
 
-- [Gateway 架构](./architecture.md#2-gateway消息中枢)
+- [Gateway 架构](./architecture.md#_2-gateway-消息中枢)
 - [钩子机制](./hooks.md)
 - [通道接入](./channels.md)

@@ -21,7 +21,7 @@ role: map
 - **Who**: frontend engineers who already use, or plan to use, Claude Code or Codex, and want to know whether to install Cindy and how it relates to the tools they already have.
 - **Prerequisites**: it is enough to know that "an agent can read files and run commands". Every term is explained the first time it appears in the [tutorial](./cindy).
 - **Non-goals**:
-  - No teaching of Claude Code, Codex or Pi themselves; see [Claude](../claude/), [Codex](../codex/) and [Pi](../pi-coding-agent).
+  - No teaching of Claude Code, Codex or Pi themselves; see [Claude](../claude/), [Codex](../codex/) and [Pi](../pi-agent).
   - No teaching of how to self-host a Cindy backend. The README states that the backend is "Not in this repo".
   - No coverage of procurement details for the Team and Enterprise editions; neither is open yet.
 
@@ -145,7 +145,7 @@ Suggested order:
 ## Related pages
 
 - [Tutorial](./cindy), [source code walkthrough](./source): the other two pages in this directory.
-- [Claude](../claude/), [Codex](../codex/), [Pi](../pi-coding-agent): the three harnesses Cindy puts inside.
+- [Claude](../claude/), [Codex](../codex/), [Pi](../pi-agent): the three harnesses Cindy puts inside.
 - [T3 Code](../t3code/): a multi-agent workspace of the same kind.
 - [Tailscale](../tailscale/), [UU Remote](../uu-remote/): remote control and networking tools.
 - [Codex cloud agent](../codex/dot): another approach, with tasks running permanently in the cloud.

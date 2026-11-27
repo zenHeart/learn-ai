@@ -46,7 +46,7 @@ Rather than reproduce a table that will be out of date next month, here is what 
 Two concrete points that are documented and worth knowing:
 
 - **ChatGPT Pro** includes access to `GPT-5.3-Codex-Spark` as a research preview.
-- **Business, Edu, and Enterprise** are the plans where managed configuration matters — see [requirements.toml](./codex-glossary#requirementstoml-managed-policy) for what an administrator can pin.
+- **Business, Edu, and Enterprise** are the plans where managed configuration matters — see [requirements.toml](./codex-glossary#requirements-toml-managed-policy) for what an administrator can pin.
 
 For anything numeric, read [learn.chatgpt.com/docs/pricing](https://learn.chatgpt.com/docs/pricing).
 

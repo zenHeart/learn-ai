@@ -170,7 +170,7 @@ Axis B: Work sits after the Codex path. Frontend engineers still use it for agen
 | Step | What | Link |
 | --- | --- | --- |
 | 1 | Positioning and three official starter tasks | [ChatGPT Work](./chatgpt-work) |
-| 2 | Local vs cloud, scheduled tasks | [Work](./chatgpt-work#2-choose-local-or-cloud) |
+| 2 | Local vs cloud, scheduled tasks | [Work](./chatgpt-work#_2-choose-local-or-cloud) |
 | 3 | Plugin and Sites boundaries | [Work](./chatgpt-work#plugins-the-connector-layer) · [Sites](./sites) |
 
 ## Feature lookup
@@ -190,7 +190,7 @@ Axis B: Work sits after the Codex path. Frontend engineers still use it for agen
 | Feature | For | Read |
 | --- | --- | --- |
 | Reviewable files | Decks / sheets / docs / PDFs | [ChatGPT Work](./chatgpt-work) |
-| Local / cloud | Local files vs keep-running | [ChatGPT Work](./chatgpt-work#2-choose-local-or-cloud) |
+| Local / cloud | Local files vs keep-running | [ChatGPT Work](./chatgpt-work#_2-choose-local-or-cloud) |
 | Plugins | Drive / Slack / SharePoint… | [ChatGPT Work](./chatgpt-work#plugins-the-connector-layer) |
 | Sites | Hosted websites and apps (public beta) | [Sites](./sites) |
 | Scheduled tasks | Recurring research, agendas, watches | [ChatGPT Work](./chatgpt-work#a-recurring-update) |

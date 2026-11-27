@@ -405,4 +405,4 @@ Changes go into `main` through pull requests, not by pushing directly. Every com
 - [`docs/dev-rules/credentials-and-local-storage.md`](https://github.com/makecindy/cindy/blob/6fdec7fb89b955be548c3f5cc9a42d83bf174aa3/docs/dev-rules/credentials-and-local-storage.md): security rules for credentials and local data; one of the items under "Unknown" above can be filled in from here.
 - [`docs/host/README.md`](https://github.com/makecindy/cindy/blob/6fdec7fb89b955be548c3f5cc9a42d83bf174aa3/docs/host/README.md): the goals, current state and unfinished items of the Node background service.
 
-On this site: for usage see the [tutorial](./cindy), for choosing it see the [learning map](./index). For the documentation of each of the three harnesses see [Claude](../claude/), [Codex](../codex/) and [Pi](../pi-coding-agent).
+On this site: for usage see the [tutorial](./cindy), for choosing it see the [learning map](./index). For the documentation of each of the three harnesses see [Claude](../claude/), [Codex](../codex/) and [Pi](../pi-agent).

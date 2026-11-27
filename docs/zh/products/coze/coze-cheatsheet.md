@@ -46,7 +46,7 @@ role: cheatsheet
 | [扣子](./coze-glossary.md#扣子) | 协作工作台 |
 | [扣子编程](./coze-glossary.md#扣子编程) | 搭建平台 |
 | [低代码智能体](./coze-glossary.md#低代码智能体) | 旧称 Bot |
-| [工作流 / 对话流](./coze-glossary.md#工作流--对话流) | 画布编排 |
+| [工作流 / 对话流](./coze-glossary.md#工作流-对话流) | 画布编排 |
 | [插件](./coze-glossary.md#插件) | API 工具集 |
 | [技能](./coze-glossary.md#技能-skill) | `SKILL.md` |
 | [知识库](./coze-glossary.md#知识库) | 静态检索 |

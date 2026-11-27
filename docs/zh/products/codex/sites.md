@@ -37,7 +37,7 @@ Sites 让 ChatGPT **创建、托管、改、分享**网站、Web 应用和游戏
 - 预发环境。部署 URL 对所选受众就是线上。
 - Codex CLI / IDE 面板。创建、保存、部署、管理走网页或桌面。CLI / IDE 只改、测本地源码。
 
-Work 仍是知识工作代理。本页是 Sites 产品。Work 里的短注在 [ChatGPT Work](./chatgpt-work#sites需要托管页面时)。
+Work 仍是知识工作代理。本页是 Sites 产品。Work 里的短注在 [ChatGPT Work](./chatgpt-work#sites-需要托管页面时)。
 
 ## 从哪打开
 

@@ -17,10 +17,10 @@ role: cheatsheet
 
 | Term | One line |
 |------|----------|
-| [TONGYI Lingma / Qoder CN](./lingma-glossary#tongyi-lingma--qoder-cn) | Alibaba Cloud coding assistant; renamed 2026-05-20 |
-| [Qoder CN IDE](./lingma-glossary#qoder-cn-ide--lingma-ide) | Standalone IDE; marketing still says Lingma IDE |
+| [TONGYI Lingma / Qoder CN](./lingma-glossary#tongyi-lingma-qoder-cn) | Alibaba Cloud coding assistant; renamed 2026-05-20 |
+| [Qoder CN IDE](./lingma-glossary#qoder-cn-ide-lingma-ide) | Standalone IDE; marketing still says Lingma IDE |
 | [IDE plugins](./lingma-glossary#ide-plugins) | JetBrains / VS Code / Visual Studio |
-| [Ask / Edit / Agent](./lingma-glossary#ask--edit--agent) | Chat modes, not products |
+| [Ask / Edit / Agent](./lingma-glossary#ask-edit-agent) | Chat modes, not products |
 | [NES](./lingma-glossary#nes-next-edit-suggestion) | Next-edit prediction |
 | [Credits](./lingma-glossary#credits) | Usage unit from 2026-05-20 |
 | [Qwen / Model Studio](./lingma-glossary#not-this) | Sibling products, not this handbook |

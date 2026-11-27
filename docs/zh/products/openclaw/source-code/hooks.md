@@ -293,6 +293,6 @@ openclaw gateway --verbose | grep hook
 
 ## 9. 延伸阅读
 
-- [Gateway 架构](./architecture.md#2-gateway消息中枢)
+- [Gateway 架构](./architecture.md#_2-gateway-消息中枢)
 - [插件系统](./plugins.md)
 - [Agent 引擎](./agents.md)

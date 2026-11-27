@@ -354,5 +354,5 @@ graph LR
 - [OpenClaw MCP 支持](https://docs.openclaw.ai/mcp)
 - [MCP SDK (Node.js)](https://github.com/modelcontextprotocol/sdk)
 - [awesome-mcp-servers](https://github.com/secret-base/awesome-mcp-servers) - MCP Server 列表
-- [工具系统](./agents.md#4-工具执行)
+- [工具系统](./agents.md#_4-工具执行)
 - [架构总览](./architecture.md)

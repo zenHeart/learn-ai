@@ -120,4 +120,4 @@ if (msg.stop_reason === "tool_use") {
 
 ## Next Steps
 
-- Explore the **[Vercel AI SDK](../frameworks/vercel-ai-sdk.md)** to use Claude and OpenAI interchangeably.
+- Explore the **[Vercel AI SDK](../../integration/frameworks/vercel-ai-sdk.md)** to use Claude and OpenAI interchangeably.

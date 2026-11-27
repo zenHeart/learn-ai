@@ -130,8 +130,8 @@ OpenAI 编程与智能代理生态
 | 步骤 | 内容 | 链接 |
 | --- | --- | --- |
 | 1 | 安装 + 登录 + 第一次只读会话 | [Codex CLI](./codex-cli) 第 1–3 步 |
-| 2 | TUI 快捷键和斜杠命令 | [→ 交互基础](./codex-cli#第-4-步--在-tui-里工作) |
-| 3 | `sandbox_mode` 与 `approval_policy` | [→ 配置](./codex-cli#第-6-步--配置) |
+| 2 | TUI 快捷键和斜杠命令 | [→ 交互基础](./codex-cli#第-4-步-—-在-tui-里工作) |
+| 3 | `sandbox_mode` 与 `approval_policy` | [→ 配置](./codex-cli#第-6-步-—-配置) |
 | 4 | `/init` 写出 `AGENTS.md` | [→ CLI](./codex-cli) 第 7 步 |
 | 5 | 日常任务配方 | [Cookbook](./codex-cookbook) |
 | 6 | flag / 配置键随手查 | [Cheatsheet](./codex-cheatsheet) |
@@ -169,8 +169,8 @@ OpenAI 编程与智能代理生态
 | 步骤 | 内容 | 链接 |
 | --- | --- | --- |
 | 1 | Work 定位与三个官方起步任务 | [ChatGPT Work](./chatgpt-work) |
-| 2 | 本地 vs 云端、定期任务 | [→ Work](./chatgpt-work#2-选本地还是云端) |
-| 3 | 插件与 Sites 边界 | [→ Work](./chatgpt-work#插件接到你真正在用的工具) · [Sites](./sites) |
+| 2 | 本地 vs 云端、定期任务 | [→ Work](./chatgpt-work#_2-选本地还是云端) |
+| 3 | 插件与 Sites 边界 | [→ Work](./chatgpt-work#插件-接到你真正在用的工具) · [Sites](./sites) |
 
 ## 功能速查表
 
@@ -189,8 +189,8 @@ OpenAI 编程与智能代理生态
 | 功能 | 用途 | 文档 |
 | --- | --- | --- |
 | 可审成品 | PPT / 表 / 文档 / PDF | [ChatGPT Work](./chatgpt-work) |
-| 本地 / 云端 | 本机文件 vs 关电脑续跑 | [ChatGPT Work](./chatgpt-work#2-选本地还是云端) |
-| 插件 | Drive / Slack / SharePoint… | [ChatGPT Work](./chatgpt-work#插件接到你真正在用的工具) |
+| 本地 / 云端 | 本机文件 vs 关电脑续跑 | [ChatGPT Work](./chatgpt-work#_2-选本地还是云端) |
+| 插件 | Drive / Slack / SharePoint… | [ChatGPT Work](./chatgpt-work#插件-接到你真正在用的工具) |
 | Sites | 托管网页和应用（公开测试） | [Sites](./sites) |
 | 定期任务 | 重复调研、议程、监控 | [ChatGPT Work](./chatgpt-work#做定期更新) |
 | Computer Use | 操作桌面 GUI（macOS / Windows） | [Computer Use](https://learn.chatgpt.com/docs/computer-use) |

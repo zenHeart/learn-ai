@@ -20,11 +20,11 @@ One line each; details in the [Glossary](./copilot-glossary):
 | Term | One-liner |
 |------|-----------|
 | [GitHub Copilot](./copilot-glossary#github-copilot) | GitHub's AI coding assistant; many doors, many models |
-| [Prompt / PE / Context](./copilot-glossary#prompt--prompt-engineering--context) | Input / how you shape the input / extra information attached |
+| [Prompt / PE / Context](./copilot-glossary#prompt-prompt-engineering-context) | Input / how you shape the input / extra information attached |
 | [Four surfaces](./copilot-glossary#four-surfaces) | Completion, Chat, CLI, Cloud agent |
-| [Ask / Edit / Agent](./copilot-glossary#ask--edit--agent) | Three autonomy levels inside Chat |
+| [Ask / Edit / Agent](./copilot-glossary#ask-edit-agent) | Three autonomy levels inside Chat |
 | [Chat participant](./copilot-glossary#chat-participant) | `@` prefix; pins the question to a domain |
-| [Tools / tool sets](./copilot-glossary#tools--tool-sets) | `#` prefix; capabilities Chat can call |
+| [Tools / tool sets](./copilot-glossary#tools-tool-sets) | `#` prefix; capabilities Chat can call |
 | [Custom instructions](./copilot-glossary#custom-instructions) | Auto-injected project constraints |
 | [Prompt files](./copilot-glossary#prompt-files) | `.prompt.md`; manually invoked reusable tasks |
 | [Agent Skills](./copilot-glossary#agent-skills) | Directory with assets; specialized task pack |

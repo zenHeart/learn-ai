@@ -17,12 +17,12 @@ role: map
 
 | 官方名称 | 官方 URL | 本站去向 |
 |----------|----------|----------|
-| Claude | https://claude.com/ | [Claude](/zh/products/ai-coding/claude/) |
-| Cursor | https://cursor.com/ | [Cursor](/zh/products/ai-coding/cursor/) |
-| Gemini | https://gemini.google.com/ | [Gemini](/zh/products/ai-coding/gemini/) |
-| Grok | https://grok.com/ | [Grok](/zh/products/ai-coding/grok/) |
-| Copilot | https://github.com/features/copilot | [Copilot](/zh/products/ai-coding/copilot/) |
-| Codex | https://openai.com/codex | [Codex](/zh/products/ai-coding/codex/) |
+| Claude | https://claude.com/ | [Claude](/zh/products/claude/) |
+| Cursor | https://cursor.com/ | [Cursor](/zh/products/cursor/) |
+| Gemini | https://gemini.google.com/ | [Gemini](/zh/products/gemini/) |
+| Grok | https://grok.com/ | [Grok](/zh/products/grok/) |
+| Copilot | https://github.com/features/copilot | [Copilot](/zh/products/copilot/) |
+| Codex | https://openai.com/codex | [Codex](/zh/products/codex/) |
 | Pi | https://pi.dev/ | [Pi](/zh/products/pi-agent/) |
 | OpenClaw | https://openclaw.ai/ | [OpenClaw](/zh/products/openclaw/) |
 | Figma AI | https://www.figma.com/ai/ | [Figma AI](/zh/products/figma-ai/) |
@@ -44,7 +44,7 @@ role: map
 | Lovable | https://lovable.dev/ | 自然语言出应用 | 目录一行 |
 | DeepWiki | https://deepwiki.com/ | 把 GitHub 仓库读成 wiki（现页旧链） | 目录一行 |
 | fish.audio | https://fish.audio/ | 文本转语音 | 目录一行 |
-| Ollama | https://ollama.com/ | 本机跑模型 | 链 [Ollama](/zh/products/tools/ollama)（本目录不写安装） |
+| Ollama | https://ollama.com/ | 本机跑模型 | 链 [Ollama](/zh/products/ollama)（本目录不写安装） |
 
 ## 非本站
 
