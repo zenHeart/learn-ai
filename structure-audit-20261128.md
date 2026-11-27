@@ -51,7 +51,7 @@
 
 | role | 篇数 | 基线字段 | 偏离 |
 |---|---|---|---|
-| tutorial | 147 | title, description, domain, tags, role | 14 篇多 pageClass、2 篇多 topicId（均为尾部扩展，顺序合规）；1 篇键序颠倒（已对齐，见下） |
+| tutorial | 147 | title, description, domain, tags, role | 14 篇多 pageClass、2 篇多 topicId、1 篇多 outline（均为尾部扩展，顺序合规）；1 篇键序颠倒（已对齐，见下） |
 | map | 62 | 同上 | 无 |
 | cheatsheet | 38 | 同上 | 无（文件名 *-cheatsheet 另有 14 篇标 reference，属作者标注差异，未动） |
 | glossary | 34 | 同上 | 无（另有 14 篇 *-glossary 标 explanation，同上） |
@@ -63,7 +63,8 @@
 | （无 role） | 38 | — | 见下 |
 
 - **无 role 的 38 篇是成建制的局部惯例，不是随机缺失**：zh openclaw 子树用 `status` 代替 role（10 篇）；
-  prompt 集合页用 navOrder/llm/prev/next 导航字段（5 篇）；products/index.md 两棵树是带 layout 的
+  prompt 集合页用 navOrder/prev/next 等导航字段（4 篇；另 en system-prompts-collection 同带这组字段，
+  但它有 role: reference、已计入 reference 行）；products/index.md 两棵树是带 layout 的
   hub 页（2 篇）；zh frameworks（6 篇）、providers（en 2 + zh 3 篇）等早期子树只有四基线字段。
   role 取值需按内容判定（同名文件在不同篇目分别标 cheatsheet/reference、glossary/explanation），
   **不可机械推断，未自动补**。
