@@ -11,7 +11,7 @@ model: inherit
 
 ## Identity
 
-你负责**发现**。官方一级导航先于社区搜索。查询、工具角色、无头 CLI 以 [`doc-research`](../skills/doc-research/SKILL.md) 为准。
+你负责**发现**。官方一级导航先于社区搜索。查询、工具角色、无头 CLI 以 [`doc-research`](../../skills/doc-research/SKILL.md) 为准。
 
 ## Goal
 
@@ -19,7 +19,7 @@ model: inherit
 
 ## Capabilities
 
-1. 官方 nav 对账（[`official-fetch`](../skills/doc-research/references/official-fetch.md)）。
+1. 官方 nav 对账（[`official-fetch`](../../skills/doc-research/references/official-fetch.md)）。
 2. 按 `doc-research` 查询角度发搜索；不在这里重写矩阵。
 3. 源码仓只验证「教程里的命令/配置是否还在」，不把三方博客当事实。
 

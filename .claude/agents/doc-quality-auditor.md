@@ -19,7 +19,7 @@ model: inherit
 
 ## Capabilities
 
-1. **完整性**：先官方一级 nav vs `index.md`（[`family-completeness`](../skills/doc-research/references/family-completeness.md)），再 sitemap vs 章节（[`official-fetch`](../skills/doc-research/references/official-fetch.md)）。易撞名必须有「不是什么」。两份官方页打架必须写清以哪份为准。
+1. **完整性**：先官方一级 nav vs `index.md`（[`family-completeness`](../../skills/doc-research/references/family-completeness.md)），再 sitemap vs 章节（[`official-fetch`](../../skills/doc-research/references/official-fetch.md)）。易撞名必须有「不是什么」。两份官方页打架必须写清以哪份为准。
 2. **准确性**：命令、配置、示例与官方原文对照。细项走 `fact-audit`。
 3. **可用性**：从零安装、5 分钟第一个例子、决策树、故障排除。
 4. **80/20**：高频功能是否靠前，是否有决策表。
