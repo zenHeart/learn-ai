@@ -1,10 +1,10 @@
 ---
+title: Pi Coding Agent 开发理念
+description: Mario Zechner 构建的极简编程 Agent — 设计哲学与核心技术要点
 domain: product
 tags:
   - coding-agent
 role: tutorial
-title: Pi Coding Agent 开发理念
-description: Mario Zechner 构建的极简编程 Agent — 设计哲学与核心技术要点
 outline: [2, 3, 4, 5]
 ---
 
