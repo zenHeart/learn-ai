@@ -836,11 +836,14 @@ Organize multiple Claude Code sessions into a team, Lead agent assigns tasks, Te
 export CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS=1
 
 # Or enable in settings
+mkdir -p ~/.claude
+cat > ~/.claude/settings.json <<'EOF'
 {
   "features": {
     "experimentalAgentTeams": true
   }
 }
+EOF
 ```
 
 ### Teammate Mode
@@ -885,8 +888,8 @@ Worktree mode: Each session has independent directory and branch, true parallel 
 ### Usage
 
 ```bash
-# Claude Code auto-manages worktree
-claude --worktree /tmp/claude-worktree-feature-a
+# Claude Code auto-manages a worktree named feature-a
+claude --worktree feature-a
 
 # Can also configure default worktree in settings
 ```
