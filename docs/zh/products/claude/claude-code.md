@@ -931,11 +931,14 @@ Claude: 使用 SendMessage 工具
 export CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS=1
 
 # 或在设置中启用
+mkdir -p ~/.claude
+cat > ~/.claude/settings.json <<'EOF'
 {
   "features": {
     "experimentalAgentTeams": true
   }
 }
+EOF
 ```
 
 ### Teammate 模式
@@ -980,8 +983,8 @@ Worktree 模式：每个会话有独立的目录和分支，真正的并行开�
 ### 使用方式
 
 ```bash
-# Claude Code 会自动管理 worktree
-claude --worktree /tmp/claude-worktree-feature-a
+# Claude Code 会自动管理名为 feature-a 的 worktree
+claude --worktree feature-a
 
 # 也可以在设置中配置默认使用 worktree
 ```
