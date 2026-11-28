@@ -5,11 +5,13 @@
 ## 安装
 
 ```bash
+mkdir -p ~/.claude/skills
+
 # 复制到全局 Skill 目录
 cp -r . ~/.claude/skills/code-review
 
-# 或软链
-ln -s "$(pwd)" ~/.claude/skills/code-review
+# 或软链（二选一）
+# ln -s "$(pwd)" ~/.claude/skills/code-review
 
 # 验证
 claude skill list | grep code-review
