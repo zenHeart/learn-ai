@@ -78,7 +78,7 @@ const pathSteps = [
     status: 'active',
     links: [
       { text: 'AI Coding Tools', url: '/products/' },
-      { text: 'Other Tools', url: '/products/othertools' }
+      { text: 'Other Tools', url: '/products/othertools/' }
     ]
   },
   {

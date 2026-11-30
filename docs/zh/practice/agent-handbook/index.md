@@ -4,7 +4,7 @@ description: 从阿里云《AI Agent Handbook》提炼的可执行实践卡：�
 domain: practice
 tags:
   - agent
-  - engineering
+  - enterprise
 ---
 
 # 企业 Agent 工程实践卡

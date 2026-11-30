@@ -1,21 +1,17 @@
 ---
-title: AI tools
-description: this inbox collect all useful ai tools
+title: "Moved: Other tools directory"
+description: "The Other tools directory moved to the nested canonical route."
 domain: product
-tags:
-  - coding-agent
-role: tutorial
+tags: [redirect]
+listed: false
+status: redirect
+head:
+  - - meta
+    - http-equiv: refresh
+    - content: '0; url=/products/othertools/'
+  - - link
+    - rel: canonical
+    - href: /products/othertools/
 ---
 
-# AI tools
-
-this inbox collect all useful ai tools
-
-text → audio
-
-- https://fish.audio/zh-CN/
-
-text → code
-
-- code read use  https://deepwiki.com/vuejs/core#package-architecture
-    - just change github to deepwiki ,it will show all repo information
+This directory moved to [Other tools](/products/othertools/).

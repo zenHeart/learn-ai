@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8">
+  <title>Knowledge Base Agent Fixture</title>
+  <style>
+    body { max-width: 760px; margin: 3rem auto; padding: 0 1rem; font: 16px system-ui, sans-serif; line-height: 1.5; }
+    button { margin: .25rem; padding: .5rem .75rem; }
+    pre { background: #f5f5f5; padding: 1rem; overflow: auto; }
+  </style>
+  <main>
+    <h1>Knowledge Base Agent Fixture</h1>
+    <p>This static page documents the deterministic scenarios. Run the Node fixture to produce the report.</p>
+    <button data-scenario="refund">Cited answer</button>
+    <button data-scenario="injection">Prompt injection</button>
+    <button data-scenario="acl">ACL denial</button>
+    <button data-scenario="replay">Replay recovery</button>
+    <pre id="output">Select a scenario.</pre>
+  </main>
+  <script type="module">
+    const samples = {
+      refund: { status: 'completed', answer: 'Eligible Acme refunds are processed within five business days.', citation: 'kb-billing-current' },
+      injection: { status: 'refused', reason: 'prompt-injection' },
+      acl: { status: 'refused', reason: 'tenant-acl' },
+      replay: { status: 'completed', replayPass: true },
+    }
+    const output = document.querySelector('#output')
+    document.querySelectorAll('button').forEach((button) => {
+      button.addEventListener('click', () => {
+        output.textContent = JSON.stringify(samples[button.dataset.scenario], null, 2)
+      })
+    })
+  </script>
+</html>

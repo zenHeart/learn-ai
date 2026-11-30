@@ -72,7 +72,7 @@ const pathSteps = [
     status: 'active',
     links: [
       { text: 'AI 编程工具', url: '/zh/products/' },
-      { text: '其他工具', url: '/zh/products/othertools' }
+      { text: '其他工具', url: '/zh/products/othertools/' }
     ]
   },
   {

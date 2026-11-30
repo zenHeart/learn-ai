@@ -114,6 +114,7 @@ All examples use **JavaScript/TypeScript** and are runnable locally.
 - 🚧 **Generative UI** - Dynamic form generation (planned)
 - 🚧 **Full-Stack AI SaaS** - Complete production app (planned)
 - ✅ **[MCP Lab](./examples/mcp-lab)** - Build your own AI tools with Model Context Protocol
+- ✅ **[Knowledge Base Agent](./examples/06-knowledge-base-agent)** - Deterministic retrieval, citations, policy, and replay evidence
 - ✅ **[Ollama Node](./examples/ollama-node)** - Local LLM integration
 
 ## 7. Tech Stack
