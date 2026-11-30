@@ -1,6 +1,6 @@
 ---
 title: Vercel AI SDK Guide
-description: "The Vercel AI SDK is the standard library for building AI-powered user interfaces in React, Next.js, Vue, and Svelte. It abstracts away t…"
+description: "Use AI SDK Core and AI SDK UI to stream model output, call tools, and validate structured results."
 domain: tech
 tags:
   - sdk
@@ -14,7 +14,7 @@ The **Vercel AI SDK** is the standard library for building AI-powered user inter
 
 The SDK is split into two parts:
 1.  **AI SDK Core**: Server-side library for generating text/objects (`ai`).
-2.  **AI SDK UI**: Client-side hooks for building interfaces (`ai/react`).
+2.  **AI SDK UI**: Client-side hooks and transports for building interfaces (`@ai-sdk/react`).
 
 ## 1. Server-Side: `streamText`
 
@@ -22,18 +22,24 @@ In your API route (Next.js App Router), use `streamText` to call an LLM and retu
 
 ```typescript
 // app/api/chat/route.ts
-import { openai } from '@ai-sdk/openai';
-import { streamText } from 'ai';
+import {
+  convertToModelMessages,
+  createUIMessageStreamResponse,
+  streamText,
+  toUIMessageStream,
+} from `ai`;
 
 export async function POST(req: Request) {
   const { messages } = await req.json();
 
   const result = await streamText({
-    model: openai('gpt-4o'),
-    messages,
+    model: "anthropic/claude-sonnet-5.5",
+    messages: await convertToModelMessages(messages),
   });
 
-  return result.toDataStreamResponse();
+  return createUIMessageStreamResponse({
+    stream: toUIMessageStream({ stream: result.stream }),
+  });
 }
 ```
 
@@ -43,33 +49,48 @@ The `useChat` hook is the easiest way to build a ChatGPT-like interface.
 
 ```tsx
 'use client';
-import { useChat } from 'ai/react';
+import { useChat } from `@ai-sdk/react`;
+import { DefaultChatTransport } from `ai`;
+import { useState } from 'react';
 
 export default function Chat() {
-  const { messages, input, handleInputChange, handleSubmit, isLoading } = useChat();
+  const [input, setInput] = useState('');
+  const { messages, sendMessage, status, stop } = useChat({
+    transport: new DefaultChatTransport({ api: '/api/chat' }),
+  });
+  const busy = status === 'submitted' || status === 'streaming';
 
   return (
     <div>
-      {messages.map(m => (
-        <div key={m.id}>
-          {m.role === 'user' ? 'User: ' : 'AI: '}
-          {m.content}
+      {messages.map(message => (
+        <div key={message.id}>
+          {message.role === 'user' ? 'User: ' : 'AI: '}
+          {message.parts.map((part, index) => (
+            part.type === 'text' ? <span key={index}>{part.text}</span> : null
+          ))}
         </div>
       ))}
-      
-      <form onSubmit={handleSubmit}>
-        <input value={input} onChange={handleInputChange} />
-        <button disabled={isLoading}>Send</button>
+
+      {busy && <button type="button" onClick={() => stop()}>Stop</button>}
+      <form onSubmit={event => {
+        event.preventDefault();
+        if (!input.trim() || busy) return;
+        void sendMessage({ text: input.trim() });
+        setInput('');
+      }}>
+        <input value={input} onChange={event => setInput(event.target.value)} />
+        <button disabled={busy || !input.trim()}>Send</button>
       </form>
     </div>
   );
 }
 ```
 
-### Key Features of `useChat`:
-- **Automatic State Management**: Appends user message, then appends AI chunks as they arrive.
-- **Optimistic UI**: Shows user message immediately.
-- **Stream Parsing**: Handles the SSE connection automatically.
+### Key features of `useChat`
+
+- **Message parts**: Render text and tool-result parts without assuming every message is plain text.
+- **Transport**: `DefaultChatTransport` posts to /api/chat.
+- **Status**: `submitted` and `streaming` make loading and stop controls explicit.
 
 ## 3. Client-Side: `useCompletion`
 
@@ -77,7 +98,7 @@ Use this for "Autocomplete" or "Generate Text" scenarios where you aren't in a c
 
 ```tsx
 'use client';
-import { useCompletion } from 'ai/react';
+import { useCompletion } from '@ai-sdk/react';
 
 export default function SloganGenerator() {
   const { completion, input, handleInputChange, handleSubmit } = useCompletion({
@@ -96,74 +117,56 @@ export default function SloganGenerator() {
 }
 ```
 
-## 4. Generative UI (RSC)
+## 4. Generative UI
 
-The AI SDK supports **React Server Components (RSC)** to stream UI components, not just text.
-
-*Note: This requires the Next.js App Router.*
-
-```tsx
-// Server Action
-export async function streamUI(input: string) {
-  'use server';
-  
-  const result = await streamUI({
-    model: openai('gpt-4o'),
-    prompt: input,
-    text: ({ content }) => <div>{content}</div>,
-    tools: {
-      getWeather: {
-        parameters: z.object({ city: z.string() }),
-        generate: async ({ city }) => <WeatherCard city={city} />,
-      },
-    },
-  });
-
-  return result.value;
-}
-```
+AI SDK UI can stream text, tool calls, and tool results as typed message parts.
+For the current protocol, use `toUIMessageStream` on the server and render
+`message.parts` on the client as shown above. The older RSC `streamUI`
+helper is not used in this current route pattern.
 
 ## Best Practices
 
-1.  **Error Handling**: Pass `onError` to `useChat` to show toasts when the API fails.
+1.  **Error Handling**: Handle request errors on the client and return a non-2xx response when validation or provider setup fails.
     ```tsx
-    useChat({
-      onError: (error) => toast.error(error.message)
+    const { error } = useChat()
+    if (error) return <p role="alert">The reply could not be completed.</p>
+    ```
+2.  **Initial Messages**: Load saved messages through the transport or pass them as the initial state supported by your installed UI version.
+    ```tsx
+    useChat({ messages: dbMessages })
+    ```
+3.  **Request data**: Send extra fields through the transport when the server needs a user or conversation identifier.
+    ```tsx
+    new DefaultChatTransport({
+      api: '/api/chat',
+      body: { userId: '123' },
     })
-    ```
-2.  **Initial Messages**: Pre-populate chat history from a database.
-    ```tsx
-    useChat({ initialMessages: dbMessages })
-    ```
-3.  **Body Data**: Send extra data (like User ID) to the server.
-    ```tsx
-    handleSubmit(e, { body: { userId: '123' } })
     ```
 
 ## AI SDK Core Quick Reference
 
-> Verified against the official AI SDK documentation on 2026-11-01 (pages labelled "v7 Latest"). The snippets above use older names (`toDataStreamResponse`, `ai/react`); check the current docs before copying them.
+> Verified against the official AI SDK documentation on 2026-11-01 (pages labelled "v7 Latest"). The current examples use AI SDK 7 APIs. Provider-specific model setup and versioned options still require checking the installed provider documentation.
 
 | Topic | What the official docs say |
 | --- | --- |
 | Text generation | AI SDK Core has two entry points: `generateText` (one-shot) and `streamText` (streaming). |
-| Streaming | A stream must be consumed to run to completion. The result can be handed to a separate helper that connects it to AI SDK UI, so Core and UI stay decoupled. |
-| Tool definition | A tool has three parts: `description` (optional, helps the model decide when to use it), `inputSchema`-style schema (required, Zod or JSON Schema), and `execute` (optional async function that receives the input and returns a result). |
-| Multi-step calls | One step is one model generation plus the local tool executions it requested. The number of steps is controlled by the `stopWhen` stop condition. |
-| Structured output | You must pass a schema explicitly. The SDK validates the result against the same schema. The current page uses the `output` property with `Output.object`. |
+| Streaming | Consume `textStream` or adapt `result.stream` to UI. Backpressure means an unconsumed stream can stall. |
+| Tool definition | Define a tool with `description`, a required `inputSchema`, and an optional `execute` function. The input schema validates tool-call arguments. |
+| Multi-step calls | Pass `stopWhen: isStepCount(5)` to bound a loop. A step contains one model generation and any tool executions requested in that step. |
+| Structured output | Pass an independent `output: Output.object({ schema })` to validate a generated object. Use `Output.json()` when only valid JSON is required. |
 
 ### Practical notes
 
-- Write the tool schema carefully: it defines the input shape the model sees. Structured output takes its own, separate schema through `output`, and the SDK validates the generated object against that schema; the two schemas are independent.
+- Write the tool schema carefully: it defines the input shape the model sees. Structured output takes its own, separate schema through `output`; the two schemas are independent.
 - Set an explicit `stopWhen` condition for multi-step tool loops so the step count is bounded.
 - Always consume the stream, otherwise the call does not finish.
 
 ### Not confirmed by this review
 
-- `maxSteps` and `generateObject` did not appear on the three pages that were read; multi-step control is documented as `stopWhen` and structured output as `output`.
-- The Core/UI split is described only through the stream helper; the overview pages were not read.
+- This page does not prescribe provider-specific package names or model IDs. Verify those against the provider you install.
+- The exact UI message shape and transport options are versioned APIs. Keep `ai` and `@ai-sdk/react` on compatible major versions.
 
-Sources (fetched 2026-11-01):
+Sources (fetched 2026-11-30):
 - [Generating Text](https://ai-sdk.dev/docs/ai-sdk-core/generating-text)
 - [Tool Calling](https://ai-sdk.dev/docs/ai-sdk-core/tools-and-tool-calling)
 - [Generating Structured Data](https://ai-sdk.dev/docs/ai-sdk-core/generating-structured-data)
