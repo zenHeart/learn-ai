@@ -41,5 +41,8 @@ role: map
 | DeepWiki | https://deepwiki.com/ | GitHub repo as wiki | Directory row |
 | fish.audio | https://fish.audio/ | Text to speech | Directory row |
 | Ollama | https://ollama.com/ | Local models | Link [Ollama](/products/tools/ollama) (no install here) |
+| ego (lite) | https://www.egolite.app/ | macOS Chromium browser for external AI-agent automation through the ego-browser CDP harness and Skill | Directory row; no install tutorial |
+
+The ego(lite) app is a product, while the open-source ego-browser repository contains the harness and Skill rather than the browser itself. The current official docs list macOS and Windows entry points, while the product note here records the macOS agent-browser boundary checked on 2026-11-30. See the [official quick start](https://www.egolite.app/document/en/docs/quick-start), [ego-browser repository boundary](https://github.com/citrolabs/ego-lite/blob/main/AGENTS.md), and [privacy policy](https://www.egolite.app/privacy) before handling credentials.
 
 Taobao / Douyin / WeChat / ECS: **out of scope**.

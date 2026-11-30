@@ -281,6 +281,8 @@ Four-level reading route:
 
 ### Resource table
 
+- **ego(lite)** is a concrete browser environment adapter. Its open-source `ego-browser` repository describes a Node.js CDP harness and Skill. This is stable DOM/CDP automation, not an MCP server, model, agent, or visual Computer Use replacement. Use the [Other tools directory](/products/othertools/) for the product boundary. (Official pages checked 2026-11-30.)
+
 | Name | Evidence level | Canonical URL | Purpose | Supported claim | Next |
 | --- | --- | --- | --- | --- | --- |
 | Computer use tool (Anthropic docs) | L0 (official docs) | https://docs.anthropic.com/en/docs/agents-and-tools/tool-use/computer-use-tool | Agent loop, batch semantics, injection defense, limitation list | All quotes and diagnostic tables on this page come from here (retrievedAt 2026-09-01) | browser use tool docs |

@@ -281,6 +281,8 @@ Anthropic 文档把 computer use 的核心定义为 agent loop：模型返回若
 
 ### 资源表
 
+- **ego(lite)** is a concrete browser environment adapter. Its open-source `ego-browser` repository describes a Node.js CDP harness and Skill. This is stable DOM/CDP automation, not an MCP server, model, agent, or visual Computer Use replacement. Use the [Other tools directory](/products/othertools/) for the product boundary. (Official pages checked 2026-11-30.)
+
 | 名称 | 证据层级 | canonical URL | 用途 | 支持的断言 | 下一步 |
 | --- | --- | --- | --- | --- | --- |
 | Computer use tool（Anthropic docs） | L0（官方文档） | https://docs.anthropic.com/en/docs/agents-and-tools/tool-use/computer-use-tool | agent loop、batch 语义、注入防护、局限清单 | 引用与诊断表全部出自此页（retrievedAt 2026-09-01） | browser use tool 文档 |

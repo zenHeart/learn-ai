@@ -1,0 +1,11 @@
+{
+  "name": "06-knowledge-base-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "run": "node src/cli.mjs",
+    "test": "node --test test/*.test.mjs",
+    "build": "node src/cli.mjs --scenario good --out reports/good.json && node src/cli.mjs --scenario failing --out reports/failing.json"
+  }
+}

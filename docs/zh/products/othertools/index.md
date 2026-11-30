@@ -45,6 +45,9 @@ role: map
 | DeepWiki | https://deepwiki.com/ | 把 GitHub 仓库读成 wiki（现页旧链） | 目录一行 |
 | fish.audio | https://fish.audio/ | 文本转语音 | 目录一行 |
 | Ollama | https://ollama.com/ | 本机跑模型 | 链 [Ollama](/zh/products/tools/ollama)（本目录不写安装） |
+| ego (lite) | https://www.egolite.app/ | 面向外部 AI Agent 的 macOS Chromium 浏览器，通过 ego-browser CDP harness 与 Skill 自动化网页 | 目录一行，不写安装教程 |
+
+ego(lite) 浏览器应用与开源仓库要分开：官方仓库包含 ego-browser harness 和 Skill，不包含浏览器本体。官方文档现在列出 macOS 与 Windows 入口，本目录记录 2026-11-30 核验的 macOS Agent 浏览器边界。使用凭据前先阅读[官方快速开始](https://www.egolite.app/document/en/docs/quick-start)、[ego-browser 仓库边界](https://github.com/citrolabs/ego-lite/blob/main/AGENTS.md)和[隐私政策](https://www.egolite.app/privacy)。
 
 ## 非本站
 

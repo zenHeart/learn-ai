@@ -1,21 +1,17 @@
 ---
-title: AI 工具箱
-description: 这个收件箱收集所有有用的 AI 工具。
+title: "已迁移：其他工具目录"
+description: "其他工具目录已迁移到嵌套 canonical 路径。"
 domain: product
-tags:
-  - coding-agent
-role: tutorial
+tags: [redirect]
+listed: false
+status: redirect
+head:
+  - - meta
+    - http-equiv: refresh
+    - content: '0; url=/zh/products/othertools/'
+  - - link
+    - rel: canonical
+    - href: /zh/products/othertools/
 ---
 
-# AI 工具箱
-
-这个收件箱收集所有有用的 AI 工具。
-
-文本 → 音频
-
-- https://fish.audio/zh-CN/
-
-文本 → 代码
-
-- 阅读代码使用 https://deepwiki.com/vuejs/core#package-architecture
-    - 只需将 `github` 更改为 `deepwiki`，它就会显示所有仓库信息
+本目录已迁移到[其他工具目录](/zh/products/othertools/)。

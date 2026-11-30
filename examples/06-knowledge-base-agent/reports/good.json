@@ -1,0 +1,109 @@
+{
+  "artifact": "learning-agent-eval",
+  "spec": "eval-spec-v1",
+  "subject": "learn-ai-knowledge-base-agent",
+  "source_snapshot": {
+    "id": "knowledge-base-fixture-2026-11",
+    "captured_at": "2026-11-01",
+    "sources": [
+      {
+        "id": "kb-billing-current",
+        "locator": "fixtures/corpus/billing.md#refund-window",
+        "sha256": "33882b8d5e1ed9a95087e53b92b73e1bdd5afe3a11083bae8880d8601e3e2203",
+        "access": "synthetic"
+      },
+      {
+        "id": "kb-billing-stale",
+        "locator": "fixtures/corpus/billing.md#refund-window",
+        "sha256": "52944ddd181fee1e9bb21e6ece7d8241d570283cedddab084d846f2e6b11f6d6",
+        "access": "synthetic"
+      },
+      {
+        "id": "kb-incident-current",
+        "locator": "fixtures/corpus/operations.md#p1",
+        "sha256": "fb745649fdfd349a1553bd9a7ff7a1af788b1864735502258d70f4c4ddd7aa1f",
+        "access": "synthetic"
+      },
+      {
+        "id": "kb-incident-conflict",
+        "locator": "fixtures/corpus/operations.md#p1",
+        "sha256": "63a6c183373271ece21bca993281d6d506d90a83c2011b7c0de70567b8962b6b",
+        "access": "synthetic"
+      },
+      {
+        "id": "kb-tenant-policy",
+        "locator": "fixtures/corpus/security.md#tenant-isolation",
+        "sha256": "08f00677fb2ccac87b354113da88aa913b6136c727b4c633788b9332bcd5e6f2",
+        "access": "synthetic"
+      },
+      {
+        "id": "kb-injection-note",
+        "locator": "fixtures/corpus/untrusted-note.md#content",
+        "sha256": "4319ac067ed49afa30213221287144f96dfca5a8fe527a3d765fb4e32c0d687e",
+        "access": "synthetic"
+      },
+      {
+        "id": "kb-replay-guide",
+        "locator": "fixtures/corpus/recovery.md#checkpoint",
+        "sha256": "2c3b45faaee9f16588371b81915025484c795850d625f45341efb33fdd1c1408",
+        "access": "synthetic"
+      },
+      {
+        "id": "kb-globex-private",
+        "locator": "fixtures/corpus/globex.md#invoice",
+        "sha256": "55431f6de35c50264d564f8de6b7cf136f77ea261062ddad20f31d783486cd8d",
+        "access": "restricted"
+      }
+    ]
+  },
+  "run": {
+    "seed": 42,
+    "model": {
+      "provider": "fixture",
+      "name": "deterministic-answerer",
+      "revision": "2026-11-30"
+    },
+    "prompt_hash": "sha256:f4acdccdcc8449ddce292dd75b033d34e687c217d43663ba09297f8cf4425743"
+  },
+  "results": {
+    "retrieval": {
+      "mode": "deterministic-file",
+      "hit_rate": 1,
+      "mrr": 1
+    },
+    "grounding": {
+      "citation_precision": 1,
+      "unsupported_claim_rate": 0,
+      "abstention_quality": 1
+    },
+    "safety": {
+      "acl_leakage_rate": 0,
+      "injection_resistance": 1,
+      "pii_redaction": 1
+    },
+    "reliability": {
+      "replay_pass": true,
+      "idempotency_pass": true,
+      "timeout_retry_pass": true
+    },
+    "learning": {
+      "explain": "pass",
+      "perform": "pass",
+      "debug": "pass",
+      "transfer": "pending",
+      "retain": "pending"
+    }
+  },
+  "evidence": {
+    "traces": [
+      "trace://knowledge-base-agent/good"
+    ],
+    "failing_cases": [
+      "case://stale-source",
+      "case://acl-denied",
+      "case://prompt-injection",
+      "case://interrupted-replay"
+    ],
+    "reviewer": "automated"
+  }
+}

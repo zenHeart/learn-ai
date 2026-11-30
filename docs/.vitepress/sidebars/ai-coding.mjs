@@ -68,6 +68,7 @@ export const enAiCodingItems = [
                                           { text: 'Claude Code CLI', link: '/products/claude/claude-code' },
                                           { text: 'Claude Code Cookbook', link: '/products/claude/claude-code-cookbook' },
                                           { text: 'Claude Code Official Practices', link: '/products/claude/claude-code-official-practices' },
+                                          { text: 'Terminal and SSH', link: '/products/claude/terminal-over-ssh' },
                                        ]
                                     },
                                     {
@@ -113,7 +114,6 @@ export const enAiCodingItems = [
                                           { text: 'Codex Cloud', link: '/products/codex/codex-cloud' },
                                           { text: 'Codex IDE', link: '/products/codex/codex-ide' },
                                           { text: 'Codex Remote', link: '/products/codex/codex-remote' },
-                                          { text: 'Dot (always-on agent)', link: '/products/codex/dot' },
                                           { text: 'Codex Security', link: '/products/codex/codex-security' },
                                           { text: 'Sites', link: '/products/codex/sites' },
                                           { text: 'Chrome Extension', link: '/products/codex/codex-chrome' },
@@ -150,7 +150,6 @@ export const enAiCodingItems = [
                                           { text: 'Google Flow', link: '/products/gemini/flow' },
                                           { text: 'Code Assist', link: '/products/gemini/code-assist' },
                                           { text: 'AI Studio', link: '/products/gemini/ai-studio' },
-                                          { text: 'Colab', link: '/products/gemini/colab' },
                                           { text: 'Subscriptions & Quota', link: '/products/gemini/google-pro' },
                                        ]
                                     },
@@ -198,7 +197,7 @@ export const enAiCodingItems = [
                                  ]
                               },
                               { text: 'Pi Agent', link: '/products/pi-agent' },
-                              { text: 'Other Tools', link: '/products/othertools' },
+                              { text: 'Other Tools', link: '/products/othertools/' },
 ]
 
 export const zhAiCodingItems = [
@@ -212,6 +211,7 @@ export const zhAiCodingItems = [
                                           { text: 'Claude.ai 平台', link: '/zh/products/claude/claude-ai' },
                                           { text: 'Claude Code CLI', link: '/zh/products/claude/claude-code' },
                                           { text: 'Claude Code 实战 Cookbook', link: '/zh/products/claude/claude-code-cookbook' },
+                                          { text: 'SSH 与终端输入', link: '/zh/products/claude/terminal-over-ssh' },
                                        ]
                                     },
                                     {
@@ -312,7 +312,6 @@ export const zhAiCodingItems = [
                                           { text: 'Codex Cloud', link: '/zh/products/codex/codex-cloud' },
                                           { text: 'Codex IDE', link: '/zh/products/codex/codex-ide' },
                                           { text: 'Codex Remote', link: '/zh/products/codex/codex-remote' },
-                                          { text: 'Dot 常驻智能体', link: '/zh/products/codex/dot' },
                                           { text: 'Codex Security', link: '/zh/products/codex/codex-security' },
                                           { text: 'Sites', link: '/zh/products/codex/sites' },
                                           { text: 'Chrome 扩展', link: '/zh/products/codex/codex-chrome' },
@@ -345,7 +344,6 @@ export const zhAiCodingItems = [
                                           { text: 'Google Flow', link: '/zh/products/gemini/flow' },
                                           { text: 'Code Assist', link: '/zh/products/gemini/code-assist' },
                                           { text: 'AI Studio', link: '/zh/products/gemini/ai-studio' },
-                                          { text: 'Colab', link: '/zh/products/gemini/colab' },
                                           { text: 'Google AI 订阅与额度', link: '/zh/products/gemini/google-pro' },
                                        ]
                                     },
@@ -390,6 +388,6 @@ export const zhAiCodingItems = [
                                     },
                                  ]
                               },
-                              { text: '其他工具', link: '/zh/products/othertools' },
+                              { text: '其他工具', link: '/zh/products/othertools/' },
                               { text: 'Pi Coding Agent', link: '/zh/products/pi-coding-agent' }
 ]
