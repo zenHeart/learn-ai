@@ -8,7 +8,7 @@
  *   data/products/vendors.json      厂商注册表
  *   data/products/use-cases/*.json  场景选型
  *
- * products 670 条 · categories 12 个 · use-cases 10 个
+ * products 671 条 · categories 12 个 · use-cases 10 个
  *
  * 本文件不含生成时间戳：否则每次运行都会产生差异，--check 闸门将永远报红。
  * 什么时候改的由 git 记录。
@@ -86,7 +86,7 @@ export const productHub = {
     "nameZh": "辅助工具",
     "color": "#CA8A04",
     "icon": "🧰",
-    "count": 22
+    "count": 23
   },
   {
     "id": "eval-observability",
@@ -1038,6 +1038,7 @@ export const productHub = {
       "greptile-security-agent",
       "greptile-trex",
       "grok-build",
+      "herdr",
       "higgsfield-cli",
       "huawei-cloud-zhiguoyuan",
       "huawei-codearts",
@@ -1146,7 +1147,7 @@ export const productHub = {
       "zoom-platform-studio",
       "zoom-search-and-ask-apis"
     ],
-    "productCount": 195,
+    "productCount": 196,
     "dimensions": [
       {
         "id": "ai-ide",
@@ -1201,6 +1202,7 @@ export const productHub = {
           "google-antigravity",
           "greptile-cli",
           "grok-build",
+          "herdr",
           "higgsfield-cli",
           "invideo-cli",
           "jules",
@@ -1232,7 +1234,7 @@ export const productHub = {
           "trae-mobile",
           "warp"
         ],
-        "productCount": 53
+        "productCount": 54
       },
       {
         "id": "app-builder",
@@ -2190,6 +2192,7 @@ export const productHub = {
       "flowise",
       "goose",
       "gpt4all",
+      "herdr",
       "jan",
       "langfuse",
       "llmster",
@@ -2217,7 +2220,7 @@ export const productHub = {
       "zed",
       "zoom-ai-on-prem"
     ],
-    "productCount": 33,
+    "productCount": 34,
     "dimensions": [
       {
         "id": "local-runner",
@@ -12476,6 +12479,50 @@ export const productHub = {
     },
     "lastVerifiedAt": "2026-11-25",
     "glyph": "X"
+  },
+  {
+    "id": "herdr",
+    "name": "Herdr",
+    "nameZh": "Herdr",
+    "vendor": "Herdr",
+    "vendorZh": "Herdr",
+    "logo": null,
+    "region": "intl",
+    "category": "supporting-tools",
+    "useCases": [
+      "coding",
+      "local-private"
+    ],
+    "form": "cli",
+    "surface": "standalone",
+    "solves": "Several coding agents running, and no way to tell which one is waiting on you. Herdr keeps the terminals alive and labels each pane working, blocked, idle or done.",
+    "solvesZh": "同时跑几个编程 Agent，分不清哪个在等输入。Herdr 保持终端不断，并给每个面板标上 working / blocked / idle / done。",
+    "bestFor": "You run Claude Code, Codex or similar agents in the terminal and want them to keep working after you detach, even from another machine over SSH.",
+    "bestForZh": "你在终端里跑 Claude Code、Codex 等 Agent，希望分离后它们还在跑，换一台机器 SSH 连回来仍能接上。",
+    "released": "2026-03-27",
+    "datePrecision": "day",
+    "homepage": "https://herdr.dev/",
+    "desc": "Terminal multiplexer that keeps coding agents running and shows which are blocked.",
+    "descZh": "终端多路复用器，保持编程 Agent 运行并标出哪个在等你。",
+    "tags": [
+      "terminal",
+      "session-manager",
+      "remote-access",
+      "agent-state"
+    ],
+    "status": "active",
+    "supersededBy": null,
+    "successorName": "",
+    "successorNameZh": "",
+    "handbook": {
+      "status": "written",
+      "route": {
+        "en": "/products/herdr/",
+        "zh": "/zh/products/herdr/"
+      }
+    },
+    "lastVerifiedAt": "2026-12-21",
+    "glyph": "H"
   },
   {
     "id": "aperture-tailscale",
