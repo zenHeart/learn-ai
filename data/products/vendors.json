@@ -398,6 +398,16 @@
       ]
     },
     {
+      "id": "herdr",
+      "display_name": "Herdr",
+      "display_name_zh": "Herdr",
+      "region": "intl",
+      "product_count": 1,
+      "official_domains": [
+        "herdr.dev"
+      ]
+    },
+    {
       "id": "crewai",
       "display_name": "CrewAI",
       "display_name_zh": "CrewAI",
