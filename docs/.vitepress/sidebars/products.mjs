@@ -72,7 +72,7 @@ const zhOpenClaw = {
   ]
 }
 
-// Agent workspaces (T3 Code, Cindy) and remote-access tools (Tailscale, UU Remote).
+// Agent workspaces (T3 Code, Cindy, Herdr) and remote-access tools (Tailscale, UU Remote).
 // Both language trees carry the same pages for each family.
 const workspaceFamilies = (zh) => {
   const p = zh ? '/zh' : ''
@@ -90,6 +90,12 @@ const workspaceFamilies = (zh) => {
         { text: t('🗺️ 学习地图', '🗺️ Learning Map'), link: `${p}/products/cindy/` },
         { text: t('上手教程', 'Tutorial'), link: `${p}/products/cindy/cindy` },
         { text: t('源码解读', 'Source Code'), link: `${p}/products/cindy/source` }
+      ]
+    },
+    {
+      text: 'Herdr', link: `${p}/products/herdr/`, items: [
+        { text: t('🗺️ 学习地图', '🗺️ Learning Map'), link: `${p}/products/herdr/` },
+        { text: t('上手教程', 'Tutorial'), link: `${p}/products/herdr/herdr` }
       ]
     }
   ]
