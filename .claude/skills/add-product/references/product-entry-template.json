@@ -1,0 +1,33 @@
+{
+  "id": "<kebab-slug>",
+  "name": "<Official Name>",
+  "name_zh": "<通行中文名或与 name 相同>",
+  "vendor_id": "<vendor-id>",
+  "region": "intl",
+  "category": "supporting-tools",
+  "use_cases": ["coding"],
+  "form": "cli",
+  "released": "YYYY-MM-DD",
+  "date_precision": "day",
+  "homepage": "https://example.com/",
+  "desc": "One sentence, ≤12 words.",
+  "desc_zh": "一句话，10–30 字。",
+  "solves": "Pain first, then what changes. 12–28 words.",
+  "solves_zh": "痛点先写，再写变化。20–45 字。",
+  "best_for": "Concrete trigger: when would you open it.",
+  "best_for_zh": "具体场景：什么时候你会打开它。",
+  "surface": "standalone",
+  "tags": ["terminal", "session-manager"],
+  "handbook": {
+    "status": "written",
+    "route": {
+      "en": "/products/<slug>/",
+      "zh": "/zh/products/<slug>/"
+    }
+  },
+  "status": "active",
+  "superseded_by": null,
+  "last_verified_at": "YYYY-MM-DD",
+  "notes": "日期证据来源、教程路径、未确认事项。",
+  "revisions": []
+}
