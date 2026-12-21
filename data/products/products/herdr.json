@@ -1,0 +1,41 @@
+{
+  "id": "herdr",
+  "name": "Herdr",
+  "name_zh": "Herdr",
+  "vendor_id": "herdr",
+  "region": "intl",
+  "category": "supporting-tools",
+  "use_cases": [
+    "coding",
+    "local-private"
+  ],
+  "form": "cli",
+  "released": "2026-03-27",
+  "date_precision": "day",
+  "homepage": "https://herdr.dev/",
+  "desc": "Terminal multiplexer that keeps coding agents running and shows which are blocked.",
+  "desc_zh": "终端多路复用器，保持编程 Agent 运行并标出哪个在等你。",
+  "solves": "Several coding agents running, and no way to tell which one is waiting on you. Herdr keeps the terminals alive and labels each pane working, blocked, idle or done.",
+  "solves_zh": "同时跑几个编程 Agent，分不清哪个在等输入。Herdr 保持终端不断，并给每个面板标上 working / blocked / idle / done。",
+  "best_for": "You run Claude Code, Codex or similar agents in the terminal and want them to keep working after you detach, even from another machine over SSH.",
+  "best_for_zh": "你在终端里跑 Claude Code、Codex 等 Agent，希望分离后它们还在跑，换一台机器 SSH 连回来仍能接上。",
+  "surface": "standalone",
+  "tags": [
+    "terminal",
+    "session-manager",
+    "remote-access",
+    "agent-state"
+  ],
+  "handbook": {
+    "status": "written",
+    "route": {
+      "en": "/products/herdr/",
+      "zh": "/zh/products/herdr/"
+    }
+  },
+  "status": "active",
+  "superseded_by": null,
+  "last_verified_at": "2026-12-21",
+  "notes": "首次公开可用日取 GitHub 仓库创建日 2026-03-27（ogulcancelik/herdr → herdrdev/herdr）。官方博客未见更早公告。教程已写在 docs/products/herdr/ 与 docs/zh/products/herdr/。",
+  "revisions": []
+}
