@@ -40,6 +40,7 @@ OpenAI 编程与智能代理生态
 │   ├── Remote              — 手机接着一台已连接电脑
 │   └── Security            — 插件 + CLI/SDK + 云端扫描
 ├── Dot（常驻智能体）   — 对话之间接着推进；编码任务转交 Codex
+├── Skydive（桌面实时代理）— ChatGPT 桌面端实时屏幕与语音操控
 ├── Chrome 扩展             — Work / Codex 驱动已登录的 Chrome 标签
 └── 已下线：Atlas 独立浏览器
     └── 官方于 2026-08-09 停止；浏览代理能力并入 ChatGPT / Codex
@@ -104,6 +105,7 @@ OpenAI 编程与智能代理生态
 | **Codex Security** | 找 / 确认 / 修漏洞（插件 + CLI + Cloud） | [Security](./codex-security) |
 | **Chrome 扩展** | 驱动已登录的 Chrome 标签 | [Chrome](./codex-chrome) |
 | **Dot** | ChatGPT 里的常驻智能体：在对话之间接着推进，编码任务转交 Codex | [Dot](./dot) |
+| **Skydive** | ChatGPT 桌面端实时屏幕与语音操作代理（GPT-6.1 Terra） | [Skydive](./skydive) |
 | **Atlas** | 已下线的独立浏览器，能力并入 ChatGPT / Codex | 历史 |
 
 ## 学习路径

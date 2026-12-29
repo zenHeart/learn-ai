@@ -110,6 +110,7 @@ export const enAiCodingItems = [
                                        items: [
                                           { text: 'ChatGPT Work', link: '/products/codex/chatgpt-work' },
                                           { text: 'ChatGPT Plans & Access', link: '/products/codex/chatgpt-plus' },
+                                          { text: 'Skydive', link: '/products/codex/skydive' },
                                           { text: 'Project Integration', link: '/products/codex/integration' },
                                           { text: 'Codex Cloud', link: '/products/codex/codex-cloud' },
                                           { text: 'Codex IDE', link: '/products/codex/codex-ide' },
@@ -308,6 +309,7 @@ export const zhAiCodingItems = [
                                        items: [
                                           { text: 'ChatGPT Work', link: '/zh/products/codex/chatgpt-work' },
                                           { text: 'ChatGPT 套餐与访问', link: '/zh/products/codex/chatgpt-plus' },
+                                          { text: 'Skydive', link: '/zh/products/codex/skydive' },
                                           { text: '项目集成', link: '/zh/products/codex/integration' },
                                           { text: 'Codex Cloud', link: '/zh/products/codex/codex-cloud' },
                                           { text: 'Codex IDE', link: '/zh/products/codex/codex-ide' },

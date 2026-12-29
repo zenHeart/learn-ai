@@ -8,7 +8,7 @@
  *   data/products/vendors.json      厂商注册表
  *   data/products/use-cases/*.json  场景选型
  *
- * products 671 条 · categories 12 个 · use-cases 10 个
+ * products 672 条 · categories 12 个 · use-cases 10 个
  *
  * 本文件不含生成时间戳：否则每次运行都会产生差异，--check 闸门将永远报红。
  * 什么时候改的由 git 记录。
@@ -22,7 +22,7 @@ export const productHub = {
     "nameZh": "Agent 平台",
     "color": "#7C3AED",
     "icon": "🧠",
-    "count": 154
+    "count": 155
   },
   {
     "id": "coding-agent",
@@ -307,6 +307,7 @@ export const productHub = {
       "sierra-ai",
       "sierra-horizon",
       "siri-ai",
+      "skydive",
       "skywork-ai-workspace-agents",
       "slack-ai",
       "slack-code",
@@ -356,7 +357,7 @@ export const productHub = {
       "zoom-unified-context-layer",
       "zoommate"
     ],
-    "productCount": 234,
+    "productCount": 235,
     "dimensions": [
       {
         "id": "meetings",
@@ -725,6 +726,7 @@ export const productHub = {
       "sierra-ai",
       "sierra-horizon",
       "siliconflow",
+      "skydive",
       "skywork-ai-workspace-agents",
       "stepfun-platform",
       "superhuman-go",
@@ -759,7 +761,7 @@ export const productHub = {
       "zoom-unified-context-layer",
       "zoommate"
     ],
-    "productCount": 230,
+    "productCount": 231,
     "dimensions": [
       {
         "id": "no-code",
@@ -842,9 +844,10 @@ export const productHub = {
           "kiro-autonomous-agent",
           "manus",
           "notion-custom-agents",
-          "qoder-desktop-app"
+          "qoder-desktop-app",
+          "skydive"
         ],
-        "productCount": 9
+        "productCount": 10
       },
       {
         "id": "framework",
@@ -1429,6 +1432,7 @@ export const productHub = {
       "rea",
       "scale-hospital-operations",
       "shangliang",
+      "skydive",
       "slackbot",
       "sourcegraph-code-finder",
       "tavily",
@@ -1456,7 +1460,7 @@ export const productHub = {
       "zoom-sheets",
       "zoom-unified-context-layer"
     ],
-    "productCount": 142,
+    "productCount": 143,
     "dimensions": [
       {
         "id": "answer-engine",
@@ -2397,6 +2401,52 @@ export const productHub = {
   }
 ],
   products: [
+  {
+    "id": "skydive",
+    "name": "Skydive",
+    "nameZh": "Skydive",
+    "vendor": "OpenAI",
+    "vendorZh": "OpenAI",
+    "logo": "/assets/logos/openai.ico",
+    "region": "intl",
+    "category": "agent-platform",
+    "useCases": [
+      "agent-building",
+      "office",
+      "research"
+    ],
+    "form": "desktop",
+    "surface": "in-product",
+    "solves": "Slow turn-by-turn desktop automation. Powered by GPT-6.1 Terra with continuous screen video and direct audio tokens, Skydive compresses ~11-minute tasks to ~2 minutes under human supervision.",
+    "solvesZh": "传统桌面代理交互慢、等待长。Skydive 基于 GPT-6.1 Terra，通过持续视频流与直通 audio tokens，在人在回路监督下把约 11 分钟任务压缩至约 2 分钟。",
+    "bestFor": "Short, supervised cross-app desktop chores, live software walkthroughs, creative iteration, and accessibility assistance.",
+    "bestForZh": "适合短平快跨应用杂务、软件教学标注、实时创意迭代与无障碍辅助，不适合无人值守的高风险任务。",
+    "released": "2026-12-14",
+    "datePrecision": "day",
+    "homepage": "https://openai.com/index/meet-skydive/",
+    "desc": "Real-time voice-and-screen desktop agent built into ChatGPT.",
+    "descZh": "内置于 ChatGPT 桌面端的实时语音与屏幕操作代理。",
+    "tags": [
+      "in-product",
+      "chatgpt",
+      "computer-use",
+      "voice",
+      "desktop"
+    ],
+    "status": "active",
+    "supersededBy": null,
+    "successorName": "",
+    "successorNameZh": "",
+    "handbook": {
+      "status": "written",
+      "route": {
+        "en": "/products/codex/skydive.html",
+        "zh": "/zh/products/codex/skydive.html"
+      }
+    },
+    "lastVerifiedAt": "2026-12-28",
+    "glyph": "S"
+  },
   {
     "id": "claude-ship",
     "name": "Claude Ship",

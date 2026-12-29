@@ -1,0 +1,43 @@
+{
+  "id": "skydive",
+  "name": "Skydive",
+  "name_zh": "Skydive",
+  "vendor_id": "openai",
+  "region": "intl",
+  "category": "agent-platform",
+  "use_cases": [
+    "agent-building",
+    "office",
+    "research"
+  ],
+  "form": "desktop",
+  "surface": "in-product",
+  "released": "2026-12-14",
+  "date_precision": "day",
+  "homepage": "https://openai.com/index/meet-skydive/",
+  "desc": "Real-time voice-and-screen desktop agent built into ChatGPT.",
+  "desc_zh": "内置于 ChatGPT 桌面端的实时语音与屏幕操作代理。",
+  "solves": "Slow turn-by-turn desktop automation. Powered by GPT-6.1 Terra with continuous screen video and direct audio tokens, Skydive compresses ~11-minute tasks to ~2 minutes under human supervision.",
+  "solves_zh": "传统桌面代理交互慢、等待长。Skydive 基于 GPT-6.1 Terra，通过持续视频流与直通 audio tokens，在人在回路监督下把约 11 分钟任务压缩至约 2 分钟。",
+  "best_for": "Short, supervised cross-app desktop chores, live software walkthroughs, creative iteration, and accessibility assistance.",
+  "best_for_zh": "适合短平快跨应用杂务、软件教学标注、实时创意迭代与无障碍辅助，不适合无人值守的高风险任务。",
+  "tags": [
+    "in-product",
+    "chatgpt",
+    "computer-use",
+    "voice",
+    "desktop"
+  ],
+  "handbook": {
+    "status": "written",
+    "route": {
+      "en": "/products/codex/skydive.html",
+      "zh": "/zh/products/codex/skydive.html"
+    }
+  },
+  "status": "active",
+  "superseded_by": null,
+  "last_verified_at": "2026-12-28",
+  "notes": "2026-12-14 上线 macOS，2026-12-18 扩展 Windows。证据来源：OpenAI 官方公告、Help Center (20001745)、ChatGPT Learn 文档、官方费率表 (12642688) 与 GPT-6.1 Terra 系统卡。2026-12-28：新增中英文双语手册。",
+  "revisions": []
+}

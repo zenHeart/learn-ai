@@ -40,6 +40,7 @@ OpenAI coding & agent family
 │   ├── Remote               — phone continues a connected computer
 │   └── Security             — plugin + CLI/SDK + cloud scans
 ├── Dot (always-on agent)    — keeps going between conversations; hands coding tasks to Codex
+├── Skydive (live desktop)   — real-time voice & screen agent in ChatGPT desktop
 ├── Chrome extension         — signed-in Chrome tabs for Work / Codex
 └── Retired: Atlas standalone browser
     └── Officially stopped 2026-08-09; browser-agent work moved into ChatGPT / Codex
@@ -105,6 +106,7 @@ Full definitions live in the [Glossary](./codex-glossary).
 | **Codex Security** | Find / confirm / fix vulns (plugin + CLI + cloud) | [Security](./codex-security) |
 | **Chrome extension** | Drive your signed-in Chrome tabs | [Chrome](./codex-chrome) |
 | **Dot** | Always-on agent in ChatGPT: carries on between conversations, hands coding tasks to Codex | [Dot](./dot) |
+| **Skydive** | Real-time screen and voice desktop agent in ChatGPT (GPT-6.1 Terra) | [Skydive](./skydive) |
 | **Atlas** | Retired standalone browser; capabilities moved into ChatGPT / Codex | Historical |
 
 ## Learning path
