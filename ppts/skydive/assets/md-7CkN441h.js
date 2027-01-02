@@ -1,0 +1,8 @@
+import{_ as o}from"./slidev/CodeBlockWrapper.vue_vue_type_script_setup_true_lang-BcgISFg7.js";import{b as p,o as c,w as n,g as s,e as d,m,D as a,v as u,x as f,A as l}from"./modules/vue-GSTjHaV4.js";import{I as k}from"./slidev/default-pqIA1V_h.js";import{u as _,f as g}from"./slidev/context-ClR8dCVz.js";import"./modules/unplugin-icons-D1gvQU2D.js";import"./index-Cix1M8mP.js";import"./modules/shiki-BkluEdwV.js";const V={__name:"slides.md__slidev_13",setup(x){const{$clicksContext:t,$frontmatter:i}=_();return t.setup(),(h,e)=>{const r=o;return c(),p(k,u(f(l(g)(l(i),12))),{default:n(()=>[e[1]||(e[1]=s("h1",null,"Prompt 1：需求与用例理解",-1)),d(r,m({},{title:"",ranges:[]}),{default:n(()=>[...e[0]||(e[0]=[s("pre",{class:"shiki shiki-themes vitesse-dark vitesse-light slidev-code",style:{"--shiki-dark":"#dbd7caee","--shiki-light":"#393a34","--shiki-dark-bg":"#121212","--shiki-light-bg":"#ffffff"}},[s("code",{class:"language-text"},[s("span",{class:"line"},[s("span",null,"角色：你是测试设计助手，只做分析，不执行写入。")]),a(`
+`),s("span",{class:"line"},[s("span",null,"输入：以下是脱敏后的需求、现有用例和验收规则。")]),a(`
+`),s("span",{class:"line"},[s("span",null,"任务：")]),a(`
+`),s("span",{class:"line"},[s("span",null,"1. 提取前置条件、角色、数据、主流程、异常分支。")]),a(`
+`),s("span",{class:"line"},[s("span",null,"2. 标出无法从材料证明的假设，逐条提问。")]),a(`
+`),s("span",{class:"line"},[s("span",null,"3. 给出可执行步骤和每步可观察断言。")]),a(`
+`),s("span",{class:"line"},[s("span",null,"输出：用例 ID、步骤、预期、风险、证据需求。")]),a(`
+`),s("span",{class:"line"},[s("span",null,"约束：不要编造接口、账号、URL、内部名称或通过结论。")])])],-1)])]),_:1},16),e[2]||(e[2]=s("div",{class:"card card-blue mt-4"},"验收标准：每个步骤都有“动作 + 可观察结果 + 失败证据”。",-1))]),_:1},16)}}};export{V as default};

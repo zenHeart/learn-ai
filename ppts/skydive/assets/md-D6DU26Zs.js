@@ -1,0 +1,8 @@
+import{_ as r}from"./slidev/CodeBlockWrapper.vue_vue_type_script_setup_true_lang-BcgISFg7.js";import{b as p,o as u,w as n,g as s,e as m,m as c,D as e,v as d,x as f,A as l}from"./modules/vue-GSTjHaV4.js";import{I as k}from"./slidev/default-pqIA1V_h.js";import{u as _,f as g}from"./slidev/context-ClR8dCVz.js";import"./modules/unplugin-icons-D1gvQU2D.js";import"./index-Cix1M8mP.js";import"./modules/shiki-BkluEdwV.js";const $={__name:"slides.md__slidev_15",setup(x){const{$clicksContext:t,$frontmatter:i}=_();return t.setup(),(h,a)=>{const o=r;return u(),p(k,d(f(l(g)(l(i),14))),{default:n(()=>[a[1]||(a[1]=s("h1",null,"Prompt 3：桌面客户端协作",-1)),m(o,c({},{title:"",ranges:[]}),{default:n(()=>[...a[0]||(a[0]=[s("pre",{class:"shiki shiki-themes vitesse-dark vitesse-light slidev-code",style:{"--shiki-dark":"#dbd7caee","--shiki-light":"#393a34","--shiki-dark-bg":"#121212","--shiki-light-bg":"#ffffff"}},[s("code",{class:"language-text"},[s("span",{class:"line"},[s("span",null,"你正在受控测试环境中观察桌面客户端。")]),e(`
+`),s("span",{class:"line"},[s("span",null,"先复述：目标、当前窗口、可执行动作、停止条件。")]),e(`
+`),s("span",{class:"line"},[s("span",null,"每次只做一个可逆动作，完成后读回：")]),e(`
+`),s("span",{class:"line"},[s("span",null,"- 当前窗口与控件状态")]),e(`
+`),s("span",{class:"line"},[s("span",null,"- 视觉变化")]),e(`
+`),s("span",{class:"line"},[s("span",null,"- 客户端日志 / 网络摘要（如已授权）")]),e(`
+`),s("span",{class:"line"},[s("span",null,"若出现账号、权限、外部发送或不可逆确认，立即停下并请求人工。")]),e(`
+`),s("span",{class:"line"},[s("span",null,"不要把屏幕上的敏感文本复制到输出。")])])],-1)])]),_:1},16),a[2]||(a[2]=s("blockquote",null,[s("p",null,"桌面执行要有“动作前快照”和“动作后读回”，否则复现不可审计。")],-1))]),_:1},16)}}};export{$ as default};
