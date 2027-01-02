@@ -1,0 +1,9 @@
+{
+  "name": "skydive",
+  "private": true,
+  "scripts": {
+    "build": "slidev build --base /ppts/skydive/",
+    "dev": "slidev --open",
+    "export": "slidev export"
+  }
+}
